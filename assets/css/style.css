@@ -1,0 +1,2456 @@
+@charset "UTF-8";
+
+/* ==========================================================================
+   TIPOGRAFÍAS WEB (GOOGLE FONTS: MONTSERRAT, ROBOTO CONDENSED, OSWALD)
+   ========================================================================== */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Oswald:wght@200;300;400;500;600;700&family=Roboto+Condensed:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+/* ==========================================================================
+   MÓDULOS DE SECCIONES (ARQUITECTURA MODULAR CSS)
+   ========================================================================== */
+@import url('sections/header.css');
+@import url('sections/hero.css');
+@import url('sections/que-es.css');
+@import url('sections/requisitos.css');
+@import url('sections/kit-postulacion.css');
+@import url('sections/como-postular.css');
+@import url('sections/faq.css');
+@import url('sections/footer.css');
+
+/* ==========================================================================
+   TIPOGRAFÍAS LOCALES (JOST & ZILLA SLAB)
+   ========================================================================== */
+
+/* Jost (Sans-serif principal para UI, títulos modernos y textos limpios) */
+@font-face {
+  font-family: 'Jost';
+  src: url('../fonts/Jost-Thin.ttf') format('truetype');
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Jost';
+  src: url('../fonts/Jost-ThinItalic.ttf') format('truetype');
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Jost';
+  src: url('../fonts/Jost-ExtraLight.ttf') format('truetype');
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Jost';
+  src: url('../fonts/Jost-ExtraLightItalic.ttf') format('truetype');
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Jost';
+  src: url('../fonts/Jost-Light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Jost';
+  src: url('../fonts/Jost-LightItalic.ttf') format('truetype');
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Jost';
+  src: url('../fonts/Jost-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Jost';
+  src: url('../fonts/Jost-Italic.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Jost';
+  src: url('../fonts/Jost-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Jost';
+  src: url('../fonts/Jost-MediumItalic.ttf') format('truetype');
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Jost';
+  src: url('../fonts/Jost-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Jost';
+  src: url('../fonts/Jost-SemiBoldItalic.ttf') format('truetype');
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Jost';
+  src: url('../fonts/Jost-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Jost';
+  src: url('../fonts/Jost-BoldItalic.ttf') format('truetype');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Jost';
+  src: url('../fonts/Jost-ExtraBold.ttf') format('truetype');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Jost';
+  src: url('../fonts/Jost-ExtraBoldItalic.ttf') format('truetype');
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Jost';
+  src: url('../fonts/Jost-Black.ttf') format('truetype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Jost';
+  src: url('../fonts/Jost-BlackItalic.ttf') format('truetype');
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Zilla Slab (Serif distintiva para titulares con personalidad y énfasis editorial) */
+@font-face {
+  font-family: 'Zilla Slab';
+  src: url('../fonts/ZillaSlab-Light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Zilla Slab';
+  src: url('../fonts/ZillaSlab-LightItalic.ttf') format('truetype');
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Zilla Slab';
+  src: url('../fonts/ZillaSlab-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Zilla Slab';
+  src: url('../fonts/ZillaSlab-Italic.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Zilla Slab';
+  src: url('../fonts/ZillaSlab-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Zilla Slab';
+  src: url('../fonts/ZillaSlab-MediumItalic.ttf') format('truetype');
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Zilla Slab';
+  src: url('../fonts/ZillaSlab-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Zilla Slab';
+  src: url('../fonts/ZillaSlab-SemiBoldItalic.ttf') format('truetype');
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Zilla Slab';
+  src: url('../fonts/ZillaSlab-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Zilla Slab';
+  src: url('../fonts/ZillaSlab-BoldItalic.ttf') format('truetype');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* ==========================================================================
+   VARIABLES DE DISEÑO INSTITUCIONALES (PUENTE ALTO - MIB)
+   ========================================================================== */
+:root {
+  --color-primary: #0033cc;
+  --color-primary-dark: #002299;
+  --color-primary-light: #1a53ff;
+  --color-accent-red: #e6001a;
+  --color-accent-teal: #00d2b4;
+  --color-accent-cyan: #00b4d8;
+  --color-bg-white: #ffffff;
+  --color-bg-light: #f5f8fc;
+  --color-card-border: #0044ee;
+  --color-text-dark: #0e1e38;
+  --color-text-muted: #4a5568;
+  --color-text-light: #ffffff;
+  
+  --font-main: 'Jost', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-title: 'Zilla Slab', Georgia, serif;
+
+  --radius-pill: 9999px;
+  --radius-card: 28px;
+  --radius-sm: 12px;
+
+  --shadow-subtle: 0 4px 20px rgba(0, 51, 204, 0.08);
+  --shadow-card: 0 10px 30px rgba(0, 34, 153, 0.12);
+  --shadow-hover: 0 16px 40px rgba(0, 34, 153, 0.2);
+  --transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+/* ==========================================================================
+   UTILIDADES TIPOGRÁFICAS EDITABLES (JOST & ZILLA SLAB)
+   ========================================================================== */
+
+/* Jost (100 a 900) */
+.Jost-Thin,
+.Jost-Thin-100,
+.Jost-100 { font-family: 'Jost', sans-serif !important; font-weight: 100 !important; }
+
+.Jost-ThinItalic,
+.Jost-ThinItalic-100 { font-family: 'Jost', sans-serif !important; font-weight: 100 !important; font-style: italic !important; }
+
+.Jost-ExtraLight,
+.Jost-ExtraLight-200,
+.Jost-SemiBold-200,
+.Jost-200 { font-family: 'Jost', sans-serif !important; font-weight: 200 !important; }
+
+.Jost-ExtraLightItalic,
+.Jost-ExtraLightItalic-200 { font-family: 'Jost', sans-serif !important; font-weight: 200 !important; font-style: italic !important; }
+
+.Jost-Light,
+.Jost-Light-300,
+.Jost-300 { font-family: 'Jost', sans-serif !important; font-weight: 300 !important; }
+
+.Jost-LightItalic,
+.Jost-LightItalic-300 { font-family: 'Jost', sans-serif !important; font-weight: 300 !important; font-style: italic !important; }
+
+.Jost-Regular,
+.Jost-Regular-400,
+.Jost-400 { font-family: 'Jost', sans-serif !important; font-weight: 400 !important; }
+
+.Jost-Italic,
+.Jost-Italic-400 { font-family: 'Jost', sans-serif !important; font-weight: 400 !important; font-style: italic !important; }
+
+.Jost-Medium,
+.Jost-Medium-500,
+.Jost-500 { font-family: 'Jost', sans-serif !important; font-weight: 500 !important; }
+
+.Jost-MediumItalic,
+.Jost-MediumItalic-500 { font-family: 'Jost', sans-serif !important; font-weight: 500 !important; font-style: italic !important; }
+
+.Jost-SemiBold,
+.Jost-SemiBold-600,
+.Jost-600 { font-family: 'Jost', sans-serif !important; font-weight: 600 !important; }
+
+.Jost-SemiBoldItalic,
+.Jost-SemiBoldItalic-600 { font-family: 'Jost', sans-serif !important; font-weight: 600 !important; font-style: italic !important; }
+
+.Jost-Bold,
+.Jost-Bold-700,
+.Jost-700 { font-family: 'Jost', sans-serif !important; font-weight: 700 !important; }
+
+.Jost-BoldItalic,
+.Jost-BoldItalic-700 { font-family: 'Jost', sans-serif !important; font-weight: 700 !important; font-style: italic !important; }
+
+.Jost-ExtraBold,
+.Jost-ExtraBold-800,
+.Jost-800 { font-family: 'Jost', sans-serif !important; font-weight: 800 !important; }
+
+.Jost-ExtraBoldItalic,
+.Jost-ExtraBoldItalic-800 { font-family: 'Jost', sans-serif !important; font-weight: 800 !important; font-style: italic !important; }
+
+.Jost-Black,
+.Jost-Black-900,
+.Jost-900 { font-family: 'Jost', sans-serif !important; font-weight: 900 !important; }
+
+.Jost-BlackItalic,
+.Jost-BlackItalic-900 { font-family: 'Jost', sans-serif !important; font-weight: 900 !important; font-style: italic !important; }
+
+/* Zilla Slab (300 a 700) */
+.Zilla_Slab-Light,
+.Zilla_Slab-Light-300,
+.Zilla_Slab-300 { font-family: 'Zilla Slab', Georgia, serif !important; font-weight: 300 !important; }
+
+.Zilla_Slab-LightItalic,
+.Zilla_Slab-LightItalic-300 { font-family: 'Zilla Slab', Georgia, serif !important; font-weight: 300 !important; font-style: italic !important; }
+
+.Zilla_Slab-Regular,
+.Zilla_Slab-Regular-400,
+.Zilla_Slab-400 { font-family: 'Zilla Slab', Georgia, serif !important; font-weight: 400 !important; }
+
+.Zilla_Slab-Italic,
+.Zilla_Slab-Italic-400 { font-family: 'Zilla Slab', Georgia, serif !important; font-weight: 400 !important; font-style: italic !important; }
+
+.Zilla_Slab-Medium,
+.Zilla_Slab-Medium-500,
+.Zilla_Slab-500 { font-family: 'Zilla Slab', Georgia, serif !important; font-weight: 500 !important; }
+
+.Zilla_Slab-MediumItalic,
+.Zilla_Slab-MediumItalic-500 { font-family: 'Zilla Slab', Georgia, serif !important; font-weight: 500 !important; font-style: italic !important; }
+
+.Zilla_Slab-SemiBold,
+.Zilla_Slab-SemiBold-600,
+.Zilla_Slab-600 { font-family: 'Zilla Slab', Georgia, serif !important; font-weight: 600 !important; }
+
+.Zilla_Slab-SemiBoldItalic,
+.Zilla_Slab-SemiBoldItalic-600 { font-family: 'Zilla Slab', Georgia, serif !important; font-weight: 600 !important; font-style: italic !important; }
+
+.Zilla_Slab-Bold,
+.Zilla_Slab-Bold-700,
+.Zilla_Slab-700 { font-family: 'Zilla Slab', Georgia, serif !important; font-weight: 700 !important; }
+
+.Zilla_Slab-BoldItalic,
+.Zilla_Slab-BoldItalic-700 { font-family: 'Zilla Slab', Georgia, serif !important; font-weight: 700 !important; font-style: italic !important; }
+
+/* Montserrat (Para títulos con la "M" recta arriba) */
+.Montserrat-Light,
+.Montserrat-Light-300,
+.Montserrat-300 { font-family: 'Montserrat', sans-serif !important; font-weight: 300 !important; }
+
+.Montserrat-LightItalic,
+.Montserrat-LightItalic-300 { font-family: 'Montserrat', sans-serif !important; font-weight: 300 !important; font-style: italic !important; }
+
+.Montserrat-Regular,
+.Montserrat-Regular-400,
+.Montserrat-400 { font-family: 'Montserrat', sans-serif !important; font-weight: 400 !important; }
+
+.Montserrat-Italic,
+.Montserrat-Italic-400 { font-family: 'Montserrat', sans-serif !important; font-weight: 400 !important; font-style: italic !important; }
+
+.Montserrat-Medium,
+.Montserrat-Medium-500,
+.Montserrat-500 { font-family: 'Montserrat', sans-serif !important; font-weight: 500 !important; }
+
+.Montserrat-MediumItalic,
+.Montserrat-MediumItalic-500 { font-family: 'Montserrat', sans-serif !important; font-weight: 500 !important; font-style: italic !important; }
+
+.Montserrat-SemiBold,
+.Montserrat-SemiBold-600,
+.Montserrat-600 { font-family: 'Montserrat', sans-serif !important; font-weight: 600 !important; }
+
+.Montserrat-SemiBoldItalic,
+.Montserrat-SemiBoldItalic-600 { font-family: 'Montserrat', sans-serif !important; font-weight: 600 !important; font-style: italic !important; }
+
+.Montserrat-Bold,
+.Montserrat-Bold-700,
+.Montserrat-700 { font-family: 'Montserrat', sans-serif !important; font-weight: 700 !important; }
+
+.Montserrat-BoldItalic,
+.Montserrat-BoldItalic-700 { font-family: 'Montserrat', sans-serif !important; font-weight: 700 !important; font-style: italic !important; }
+
+.Montserrat-ExtraBold,
+.Montserrat-ExtraBold-800,
+.Montserrat-800 { font-family: 'Montserrat', sans-serif !important; font-weight: 800 !important; }
+
+.Montserrat-ExtraBoldItalic,
+.Montserrat-ExtraBoldItalic-800 { font-family: 'Montserrat', sans-serif !important; font-weight: 800 !important; font-style: italic !important; }
+
+.Montserrat-Black,
+.Montserrat-Black-900,
+.Montserrat-900 { font-family: 'Montserrat', sans-serif !important; font-weight: 900 !important; }
+
+.Montserrat-BlackItalic,
+.Montserrat-BlackItalic-900 { font-family: 'Montserrat', sans-serif !important; font-weight: 900 !important; font-style: italic !important; }
+
+/* Roboto Condensed (Alta, condensada con M recta arriba) */
+.Roboto_Condensed-Light,
+.Roboto_Condensed-Light-300,
+.Roboto_Condensed-300 { font-family: 'Roboto Condensed', sans-serif !important; font-weight: 300 !important; }
+
+.Roboto_Condensed-LightItalic,
+.Roboto_Condensed-LightItalic-300 { font-family: 'Roboto Condensed', sans-serif !important; font-weight: 300 !important; font-style: italic !important; }
+
+.Roboto_Condensed-Regular,
+.Roboto_Condensed-Regular-400,
+.Roboto_Condensed-400 { font-family: 'Roboto Condensed', sans-serif !important; font-weight: 400 !important; }
+
+.Roboto_Condensed-Italic,
+.Roboto_Condensed-Italic-400 { font-family: 'Roboto Condensed', sans-serif !important; font-weight: 400 !important; font-style: italic !important; }
+
+.Roboto_Condensed-Medium,
+.Roboto_Condensed-Medium-500,
+.Roboto_Condensed-500 { font-family: 'Roboto Condensed', sans-serif !important; font-weight: 500 !important; }
+
+.Roboto_Condensed-MediumItalic,
+.Roboto_Condensed-MediumItalic-500 { font-family: 'Roboto Condensed', sans-serif !important; font-weight: 500 !important; font-style: italic !important; }
+
+.Roboto_Condensed-SemiBold,
+.Roboto_Condensed-SemiBold-600,
+.Roboto_Condensed-600 { font-family: 'Roboto Condensed', sans-serif !important; font-weight: 600 !important; }
+
+.Roboto_Condensed-SemiBoldItalic,
+.Roboto_Condensed-SemiBoldItalic-600 { font-family: 'Roboto Condensed', sans-serif !important; font-weight: 600 !important; font-style: italic !important; }
+
+.Roboto_Condensed-Bold,
+.Roboto_Condensed-Bold-700,
+.Roboto_Condensed-700 { font-family: 'Roboto Condensed', sans-serif !important; font-weight: 700 !important; }
+
+.Roboto_Condensed-BoldItalic,
+.Roboto_Condensed-BoldItalic-700 { font-family: 'Roboto Condensed', sans-serif !important; font-weight: 700 !important; font-style: italic !important; }
+
+.Roboto_Condensed-ExtraBold,
+.Roboto_Condensed-ExtraBold-800,
+.Roboto_Condensed-800 { font-family: 'Roboto Condensed', sans-serif !important; font-weight: 800 !important; }
+
+.Roboto_Condensed-ExtraBoldItalic,
+.Roboto_Condensed-ExtraBoldItalic-800 { font-family: 'Roboto Condensed', sans-serif !important; font-weight: 800 !important; font-style: italic !important; }
+
+.Roboto_Condensed-Black,
+.Roboto_Condensed-Black-900,
+.Roboto_Condensed-900 { font-family: 'Roboto Condensed', sans-serif !important; font-weight: 900 !important; }
+
+.Roboto_Condensed-BlackItalic,
+.Roboto_Condensed-BlackItalic-900 { font-family: 'Roboto Condensed', sans-serif !important; font-weight: 900 !important; font-style: italic !important; }
+
+/* Oswald (Ultra alta y estilizada) */
+.Oswald-ExtraLight,
+.Oswald-ExtraLight-200,
+.Oswald-200 { font-family: 'Oswald', sans-serif !important; font-weight: 200 !important; }
+
+.Oswald-Light,
+.Oswald-Light-300,
+.Oswald-300 { font-family: 'Oswald', sans-serif !important; font-weight: 300 !important; }
+
+.Oswald-LightItalic,
+.Oswald-LightItalic-300 { font-family: 'Oswald', sans-serif !important; font-weight: 300 !important; font-style: italic !important; }
+
+.Oswald-Regular,
+.Oswald-Regular-400,
+.Oswald-400 { font-family: 'Oswald', sans-serif !important; font-weight: 400 !important; }
+
+.Oswald-Italic,
+.Oswald-Italic-400 { font-family: 'Oswald', sans-serif !important; font-weight: 400 !important; font-style: italic !important; }
+
+.Oswald-Medium,
+.Oswald-Medium-500,
+.Oswald-500 { font-family: 'Oswald', sans-serif !important; font-weight: 500 !important; }
+
+.Oswald-SemiBold,
+.Oswald-SemiBold-600,
+.Oswald-600 { font-family: 'Oswald', sans-serif !important; font-weight: 600 !important; }
+
+.Oswald-SemiBoldItalic,
+.Oswald-SemiBoldItalic-600 { font-family: 'Oswald', sans-serif !important; font-weight: 600 !important; font-style: italic !important; }
+
+.Oswald-Bold,
+.Oswald-Bold-700,
+.Oswald-700 { font-family: 'Oswald', sans-serif !important; font-weight: 700 !important; }
+
+.Oswald-BoldItalic,
+.Oswald-BoldItalic-700 { font-family: 'Oswald', sans-serif !important; font-weight: 700 !important; font-style: italic !important; }
+
+/* Averta (Tipografía geométrica original del diseñador) */
+.Averta-Light,
+.Averta-Light-300,
+.Averta-300 { font-family: 'Averta', 'Averta PE', 'Jost', sans-serif !important; font-weight: 300 !important; }
+
+.Averta-LightItalic,
+.Averta-LightItalic-300 { font-family: 'Averta', 'Averta PE', 'Jost', sans-serif !important; font-weight: 300 !important; font-style: italic !important; }
+
+.Averta-Regular,
+.Averta-Regular-400,
+.Averta-400 { font-family: 'Averta', 'Averta PE', 'Jost', sans-serif !important; font-weight: 400 !important; }
+
+.Averta-Italic,
+.Averta-Italic-400 { font-family: 'Averta', 'Averta PE', 'Jost', sans-serif !important; font-weight: 400 !important; font-style: italic !important; }
+
+.Averta-Medium,
+.Averta-Medium-500,
+.Averta-500 { font-family: 'Averta', 'Averta PE', 'Jost', sans-serif !important; font-weight: 500 !important; }
+
+.Averta-MediumItalic,
+.Averta-MediumItalic-500 { font-family: 'Averta', 'Averta PE', 'Jost', sans-serif !important; font-weight: 500 !important; font-style: italic !important; }
+
+.Averta-SemiBold,
+.Averta-SemiBold-600,
+.Averta-600 { font-family: 'Averta', 'Averta PE', 'Jost', sans-serif !important; font-weight: 600 !important; }
+
+.Averta-SemiBoldItalic,
+.Averta-SemiBoldItalic-600 { font-family: 'Averta', 'Averta PE', 'Jost', sans-serif !important; font-weight: 600 !important; font-style: italic !important; }
+
+.Averta-Bold,
+.Averta-Bold-700,
+.Averta-700 { font-family: 'Averta', 'Averta PE', 'Jost', sans-serif !important; font-weight: 700 !important; }
+
+.Averta-BoldItalic,
+.Averta-BoldItalic-700 { font-family: 'Averta', 'Averta PE', 'Jost', sans-serif !important; font-weight: 700 !important; font-style: italic !important; }
+
+.Averta-ExtraBold,
+.Averta-ExtraBold-800,
+.Averta-800 { font-family: 'Averta', 'Averta PE', 'Jost', sans-serif !important; font-weight: 800 !important; }
+
+.Averta-ExtraBoldItalic,
+.Averta-ExtraBoldItalic-800 { font-family: 'Averta', 'Averta PE', 'Jost', sans-serif !important; font-weight: 800 !important; font-style: italic !important; }
+
+.Averta-Black,
+.Averta-Black-900,
+.Averta-900 { font-family: 'Averta', 'Averta PE', 'Jost', sans-serif !important; font-weight: 900 !important; }
+
+.Averta-BlackItalic,
+.Averta-BlackItalic-900 { font-family: 'Averta', 'Averta PE', 'Jost', sans-serif !important; font-weight: 900 !important; font-style: italic !important; }
+
+/* ==========================================================================
+   RESET & ESTILOS BASE
+   ========================================================================== */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+  overflow-x: hidden;
+  max-width: 100vw;
+  width: 100%;
+}
+
+body {
+  font-family: var(--font-main);
+  background-color: var(--color-bg-white);
+  color: var(--color-text-dark);
+  line-height: 1.5;
+  overflow-x: hidden;
+  max-width: 100vw;
+  width: 100%;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: var(--transition);
+}
+
+ul {
+  list-style: none;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ==========================================================================
+   HEADER & NAVBAR
+   ========================================================================== */
+.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background: rgba(0, 51, 204, 0.95);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+  transition: var(--transition);
+}
+
+.site-header.scrolled {
+  background: rgba(0, 34, 153, 0.98);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 84px;
+}
+
+.header-brand {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.header-logo-img {
+  height: 54px;
+  width: auto;
+  object-fit: contain;
+}
+
+.navbar-nav {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.nav-link {
+  color: #ffffff;
+  font-weight: 500;
+  font-size: 1.05rem;
+  position: relative;
+  padding: 8px 0;
+  opacity: 0.9;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  opacity: 1;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background-color: #ffffff;
+  transition: var(--transition);
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+  width: 100%;
+}
+
+.btn-nav-action {
+  background: #ffffff;
+  color: var(--color-primary);
+  font-weight: 700;
+  font-size: 0.95rem;
+  padding: 10px 22px;
+  border-radius: var(--radius-pill);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  border: 2px solid #ffffff;
+}
+
+.btn-nav-action:hover {
+  background: transparent;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+/* Botón menú móvil */
+.mobile-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: #ffffff;
+  font-size: 1.8rem;
+  cursor: pointer;
+  padding: 8px;
+}
+
+/* ==========================================================================
+   HERO SECTION (Fondo Azul + Cordillera + Logo MIB + CTA)
+   ========================================================================== */
+.hero-section {
+  position: relative;
+  background: var(--color-primary);
+  background-image: linear-gradient(180deg, rgba(0, 39, 180, 0.1) 0%, rgba(0, 24, 120, 0.2) 100%), url('../images/bg_hero_cordillera.jpg');
+  background-size: cover;
+  background-position: center bottom;
+  background-repeat: no-repeat;
+  color: #ffffff;
+  padding-top: 130px;
+  padding-bottom: 70px;
+  text-align: center;
+  overflow: hidden;
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.hero-main-logo {
+  width: 100%;
+  max-width: 720px;
+  height: auto;
+  margin-bottom: 36px;
+  filter: drop-shadow(0 10px 25px rgba(0, 0, 0, 0.2));
+  animation: fadeInDown 0.8s ease-out;
+}
+
+.hero-cta-group {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  max-width: 550px;
+  margin-bottom: 30px;
+}
+
+/* Botones con borde redondeado estilo cápsula del diseño */
+.btn-capsule {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 28px;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-title);
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-align: center;
+  cursor: pointer;
+  transition: var(--transition);
+  max-width: 100%;
+  box-sizing: border-box;
+  word-break: break-word;
+}
+
+.btn-capsule-outline {
+  background: transparent;
+  color: #ffffff;
+  border: 2.5px solid #ffffff;
+}
+
+.btn-capsule-outline:hover {
+  background: #ffffff;
+  color: var(--color-primary);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+
+.btn-capsule-solid-white {
+  background: #ffffff;
+  color: var(--color-primary);
+  border: 2.5px solid #ffffff;
+}
+
+.btn-capsule-solid-white:hover {
+  background: transparent;
+  color: #ffffff;
+  transform: translateY(-3px);
+}
+
+.scroll-indicator-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border: 2px solid rgba(255, 255, 255, 0.8);
+  border-radius: 50%;
+  color: #ffffff;
+  font-size: 1.1rem;
+  margin: 10px 0 25px 0;
+  animation: bounceDown 2s infinite;
+}
+
+/* Banner Destacado Hero ("EN COMUNIDAD TRANSFORMAMOS NUESTROS BARRIOS") */
+.hero-banner-card {
+  width: 100%;
+  max-width: 1140px;
+  background: rgba(0, 85, 255, 0.45);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-radius: var(--radius-card);
+  padding: 32px 48px;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 48px;
+  text-align: left;
+  margin-top: 15px;
+  margin-bottom: 45px;
+}
+
+.banner-left {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.banner-line1 {
+  font-size: 1.6rem;
+  font-weight: 300;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.banner-line2 {
+  font-size: 2.1rem;
+  font-weight: 900;
+  line-height: 1.1;
+  text-transform: uppercase;
+  color: #ffffff;
+}
+
+.badge-red {
+  display: inline-block;
+  background-color: var(--color-accent-red);
+  color: #ffffff;
+  padding: 7px 18px;
+  border-radius: var(--radius-pill);
+  font-size: 1.4rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-top: 6px;
+  width: fit-content;
+}
+
+.banner-right p {
+  font-size: 1.15rem;
+  font-weight: 400;
+  font-style: italic;
+  line-height: 1.55;
+  color: rgba(255, 255, 255, 0.95);
+}
+
+/* Titular ¡El Municipio la hace REALIDAD CONTIGO! */
+.hero-motto {
+  margin-top: 10px;
+  margin-bottom: 35px;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.hero-motto h1 {
+  line-height: 1.05;
+  margin: 0;
+  padding: 0;
+}
+
+.hero-motto h2 {
+  font-family: var(--font-title);
+  font-size: 2.4rem;
+  font-style: italic;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 4px;
+}
+
+.hero-motto h3 {
+  font-family: var(--font-main);
+  font-size: 2.7rem;
+  font-weight: 900;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: #ffffff;
+}
+
+/* Sección Video & Frase de Apertura */
+.hero-video-row {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 40px;
+  align-items: center;
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto 30px auto;
+  text-align: left;
+}
+
+.hero-video-text {
+  font-size: 1.5rem;
+  font-style: italic;
+  line-height: 1.45;
+  color: #ffffff;
+}
+
+.hero-video-text strong {
+  font-style: normal;
+  font-weight: 800;
+}
+
+.hero-video-box {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 3px solid rgba(255, 255, 255, 0.85);
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.25);
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.hero-video-box:hover {
+  border-color: #ffffff;
+  transform: scale(1.02);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.video-play-btn {
+  width: 76px;
+  height: 76px;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-primary);
+  font-size: 2rem;
+  padding-left: 6px;
+  transition: var(--transition);
+}
+
+.hero-video-box:hover .video-play-btn {
+  background: #ffffff;
+  transform: scale(1.1);
+  color: var(--color-accent-red);
+}
+
+.hero-conoce-mas {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin-top: 20px;
+  color: #ffffff;
+}
+
+.hero-conoce-mas span {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+/* ==========================================================================
+   SECCIONES Y PILL BADGES
+   ========================================================================== */
+.section-badge-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.section-pill-badge {
+  display: inline-block;
+  background-color: var(--color-accent-red);
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 1.45rem;
+  padding: 10px 36px;
+  border-radius: var(--radius-pill);
+  box-shadow: 0 4px 15px rgba(230, 0, 26, 0.25);
+  text-align: center;
+}
+
+.section-circle-arrow {
+  width: 32px;
+  height: 32px;
+  border: 2px solid var(--color-text-muted);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+  margin-top: 10px;
+}
+
+.section-white-bg {
+  background-color: #ffffff;
+  padding: 70px 0;
+}
+
+/* ==========================================================================
+   ¿QUÉ ES EL FONDO MIB 2026?
+   ========================================================================== */
+.card-with-overlapping-badge {
+  position: relative;
+  max-width: 960px;
+  margin: 40px auto 60px auto;
+  padding-top: 35px;
+}
+
+.card-with-overlapping-badge .section-badge-wrapper {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translate(-50%, -10%);
+  z-index: 2;
+  margin-bottom: 0;
+}
+
+.card-with-overlapping-badge .section-pill-badge,
+.section-badge-que-es,
+.section-badge-usos {
+  box-shadow: 0 10px 25px rgba(230, 0, 26, 0.35);
+  white-space: nowrap !important;
+  text-align: center;
+}
+
+.info-card-bordered {
+  position: relative;
+  background: #ffffff;
+  border: 3.5px solid var(--color-primary);
+  border-radius: var(--radius-card);
+  padding: 48px 48px 40px 48px;
+  max-width: 960px;
+  margin: 0 auto;
+  box-shadow: var(--shadow-subtle);
+}
+
+.info-card-bordered h3 {
+  font-family: var(--font-title);
+  color: var(--color-primary);
+  font-size: 1.95rem;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.info-card-bordered p {
+  font-size: 1.25rem;
+  line-height: 1.6;
+  font-style: italic;
+  color: var(--color-text-muted);
+}
+
+.info-card-bordered p strong {
+  font-style: normal;
+  font-weight: 700;
+  color: var(--color-text-dark);
+}
+
+/* Lista: ¿En qué se pueden usar estos fondos? */
+.fondos-usos-list {
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.uso-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.uso-arrow {
+  font-size: 2rem;
+  color: var(--color-primary);
+  line-height: 1.1;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.uso-content h4 {
+  font-family: var(--font-title);
+  font-size: 1.55rem;
+  font-weight: 700;
+  color: var(--color-text-dark);
+  margin-bottom: 4px;
+}
+
+.uso-content p {
+  font-size: 1.2rem;
+  font-style: italic;
+  color: var(--color-text-muted);
+}
+
+/* ==========================================================================
+   SECCIÓN REQUISITOS (FONDO CANCHA COMUNITARIA + CURVAS CÓNCAVAS)
+   ========================================================================== */
+.section-curved-blue {
+  position: relative;
+  background: var(--color-primary);
+  background-image: linear-gradient(180deg, rgba(0, 40, 190, 0.1) 0%, rgba(0, 25, 130, 0.2) 100%), url('../images/bg_cancha_comunitaria.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #ffffff;
+  padding: 130px 0 100px 0;
+  margin-top: 0;
+  overflow: hidden;
+}
+
+/* Arco blanco superior (baja hacia el centro formando el lente) */
+.section-curved-blue::before {
+  content: '';
+  position: absolute;
+  top: -90px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 130%;
+  max-width: none !important;
+  height: 230px;
+  background-color: #ffffff;
+  border-radius: 0 0 50% 50%;
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* Arco blanco inferior (sube hacia el centro cerrando el lente) */
+.section-curved-blue::after {
+  content: '';
+  position: absolute;
+  bottom: -90px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 130%;
+  max-width: none !important;
+  height: 200px;
+  background-color: #ffffff;
+  border-radius: 50% 50% 0 0;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.section-curved-blue .container {
+  position: relative;
+  z-index: 2;
+}
+
+.section-title-white {
+  font-family: var(--font-title);
+  font-size: 2.6rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  text-align: center;
+  margin-bottom: 45px;
+  letter-spacing: 0.5px;
+}
+/* Reglas de beneficiarios administradas exclusivamente en sections/requisitos.css */
+
+/* ==========================================================================
+   SECCIÓN KIT DE POSTULACIÓN & DOCUMENTACIÓN
+   ========================================================================== */
+.section-kit {
+  background-color: #ffffff;
+  padding: 70px 0;
+  margin-top: 0;
+  position: relative;
+  z-index: 10;
+}
+
+.kit-header {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto 40px auto;
+}
+
+.kit-header h2 {
+  font-family: var(--font-title);
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  margin-bottom: 12px;
+}
+
+.kit-header p {
+  font-size: 1.25rem;
+  font-style: italic;
+  color: var(--color-text-muted);
+}
+
+/* Grid de Documentos Descargables (Kit de Postulación) */
+.kit-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  max-width: 960px;
+  margin: 0 auto 60px auto;
+}
+
+.kit-download-card {
+  border: 2px solid #e2e8f0;
+  border-radius: var(--radius-card);
+  padding: 24px 28px;
+  background: #ffffff;
+  box-shadow: var(--shadow-subtle);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: var(--transition);
+}
+
+.kit-download-card:hover {
+  border-color: var(--color-primary);
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-card);
+}
+
+.kit-card-icon {
+  font-size: 2.2rem;
+  color: var(--color-primary);
+  margin-bottom: 16px;
+}
+
+.kit-card-info h4 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-text-dark);
+  margin-bottom: 6px;
+}
+
+.kit-card-info p {
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+  margin-bottom: 18px;
+}
+
+.btn-download-kit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 18px;
+  border-radius: var(--radius-pill);
+  font-weight: 600;
+  font-size: 0.95rem;
+  background: var(--color-primary);
+  color: #ffffff;
+  transition: var(--transition);
+}
+
+.btn-download-kit:hover {
+  background: var(--color-accent-red);
+}
+
+/* Panel ¿QUÉ DOCUMENTOS NECESITO? con banner lateral azul "DOCUMENTACIÓN" */
+.documentacion-layout {
+  display: flex;
+  max-width: 960px;
+  margin: 0 auto;
+  border: 2px solid #d9e2ec;
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+  background: #ffffff;
+}
+
+.doc-sidebar-strip {
+  background: var(--color-primary);
+  background-image: linear-gradient(180deg, rgba(0, 45, 190, 0) 0%, rgba(0, 25, 130,0) 100%), url('../images/bg_postulacion_azul.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 95px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 20px 0 0 20px;
+}
+
+.doc-vertical-title {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  color: #ffffff;
+  font-size: 1.8rem;
+  font-weight: 900;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+}
+
+.doc-content-body {
+  flex-grow: 1;
+  padding: 36px 44px;
+}
+
+.doc-group-title {
+  display: inline-block;
+  background: var(--color-primary);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 1.05rem;
+  padding: 6px 20px;
+  border-radius: var(--radius-pill);
+  margin-bottom: 20px;
+}
+
+.doc-steps-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.doc-step-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.doc-step-name {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--color-primary);
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.doc-step-desc {
+  font-size: 1.1rem;
+  font-style: italic;
+  color: var(--color-text-muted);
+  padding-left: 26px;
+  position: relative;
+}
+
+.doc-step-desc::before {
+  content: '→';
+  color: var(--color-accent-red);
+  font-size: 1.2rem;
+  position: absolute;
+  left: 6px;
+  top: -1px;
+}
+
+.doc-separator-line {
+  height: 2px;
+  background: var(--color-accent-red);
+  margin: 32px 0;
+}
+
+/* ==========================================================================
+   SECCIÓN DÓNDE Y CÓMO POSTULAR (AZUL CURVADA - LENTE CÓNCAVA/CONVEXA)
+   ========================================================================== */
+.section-postulacion-azul {
+  position: relative;
+  background: var(--color-primary);
+  background-image: linear-gradient(180deg, rgba(0, 45, 190, 0.1) 0%, rgba(0, 25, 130, 0.2) 100%), url('../images/bg_postulacion_azul.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #ffffff;
+  padding: 130px 0 140px 0;
+  margin-top: 0;
+  overflow: hidden;
+}
+
+/* Arco blanco superior (baja hacia el centro formando el lente donde se monta el badge) */
+.section-postulacion-azul::before {
+  content: '';
+  position: absolute;
+  top: -90px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 130%;
+  max-width: none !important;
+  height: 230px;
+  background-color: #ffffff;
+  border-radius: 0 0 50% 50%;
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* Arco blanco inferior (sube hacia el centro cerrando hacia FAQ) */
+.section-postulacion-azul::after {
+  content: '';
+  position: absolute;
+  bottom: -90px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 130%;
+  max-width: none !important;
+  height: 200px;
+  background-color: #ffffff;
+  border-radius: 50% 50% 0 0;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.section-postulacion-azul .container {
+  position: relative;
+  z-index: 2;
+}
+
+#como-postular .section-badge-wrapper {
+  margin-top: -142px;
+  margin-bottom: 35px;
+  position: relative;
+  z-index: 10;
+}
+
+.postulacion-channels-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 36px;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.postulacion-box {
+  position: relative;
+  border: 2px solid rgba(255, 255, 255, 0.65);
+  border-radius: var(--radius-card);
+  padding: 40px 36px 36px 36px;
+  background: rgba(0, 51, 204, 0.25);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.postulacion-pill-header {
+  position: absolute;
+  top: -20px;
+  background-color: var(--color-accent-red);
+  color: #ffffff;
+  font-size: 1.25rem;
+  font-weight: 700;
+  padding: 6px 30px;
+  border-radius: var(--radius-pill);
+}
+
+.postulacion-box p {
+  font-size: 1.2rem;
+  line-height: 1.6;
+  font-style: italic;
+  margin-bottom: 24px;
+}
+
+.postulacion-box p strong {
+  font-style: normal;
+  font-weight: 700;
+}
+
+.postulacion-presencial-address {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.address-title {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.address-title i {
+  color: var(--color-accent-red);
+}
+
+.address-schedule {
+  font-size: 1.15rem;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* ==========================================================================
+   SECCIÓN PREGUNTAS FRECUENTES (FAQ)
+   ========================================================================== */
+.section-faq {
+  background-color: #ffffff;
+  padding: 60px 0 0px 0;
+  position: relative;
+  z-index: 10;
+}
+
+#faq .section-badge-wrapper {
+  margin-top: -65px;
+  margin-bottom: 30px;
+  position: relative;
+  z-index: 10;
+}
+
+.faq-list {
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.faq-item {
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 24px;
+}
+
+.faq-question {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-family: var(--font-title);
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  line-height: 1.35;
+  margin-bottom: 12px;
+}
+
+.faq-arrow {
+  color: var(--color-accent-red);
+  font-size: 1.5rem;
+  flex-shrink: 0;
+  margin-top: -2px;
+}
+
+.faq-answer {
+  font-size: 1.2rem;
+  font-style: italic;
+  color: var(--color-text-muted);
+  line-height: 1.6;
+  padding-left: 32px;
+}
+
+.faq-answer strong {
+  font-style: normal;
+  font-weight: 700;
+  color: var(--color-text-dark);
+}
+
+/* ==========================================================================
+   FOOTER INSTITUCIONAL
+   ========================================================================== */
+.site-footer {
+  background-color: #ffffff;
+  padding: 60px 0 40px 0;
+  border-top: 1px solid #e2e8f0;
+}
+
+.footer-logos-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 36px;
+}
+
+.footer-logo-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 980px;
+}
+
+.footer-strip-img {
+  width: 100%;
+  max-width: 920px;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.05));
+}
+
+.footer-bottom-bar {
+  text-align: center;
+  padding-top: 24px;
+  border-top: 1px solid #edf2f7;
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+}
+
+/* ==========================================================================
+   ANIMACIONES & UTILITARIOS
+   ========================================================================== */
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes bounceDown {
+  0%, 20%, 50%, 80%, 100% {
+    transform: translateY(0);
+  }
+  40% {
+    transform: translateY(6px);
+  }
+  60% {
+    transform: translateY(3px);
+  }
+}
+
+/* Modal de Video */
+.video-modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(8px);
+  z-index: 2000;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.video-modal.active {
+  display: flex;
+}
+
+.video-modal-content {
+  position: relative;
+  width: 100%;
+  max-width: 860px;
+  aspect-ratio: 16 / 9;
+  background: #000000;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+.video-close-btn {
+  position: absolute;
+  top: -45px;
+  right: 0;
+  background: none;
+  border: none;
+  color: #ffffff;
+  font-size: 2rem;
+  cursor: pointer;
+}
+
+/* ==========================================================================
+   RESPONSIVE DESIGN (DESKTOP & MOBILE FIRST INTEGRATION)
+   ========================================================================== */
+
+@media (max-width: 992px) {
+  .hero-banner-card {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 24px;
+    padding: 28px 24px;
+  }
+
+  .banner-left {
+    align-items: center;
+    text-align: center;
+  }
+
+  .hero-video-row {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 24px;
+  }
+
+  .postulacion-channels-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .documentacion-layout {
+    flex-direction: row;
+    align-items: stretch;
+  }
+
+  .doc-sidebar-strip {
+    width: 70px;
+    height: auto;
+    align-self: stretch;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+  }
+
+  .doc-vertical-title {
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    font-size: 1.4rem !important;
+    letter-spacing: 4px;
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 768px) {
+  /* Regla de contención contra desborde horizontal */
+  *, *::before, *::after {
+    box-sizing: border-box !important;
+  }
+
+  img, svg, video {
+    max-width: 100% !important;
+    height: auto !important;
+  }
+
+  html, body {
+    overflow-x: hidden !important;
+    width: 100% !important;
+    max-width: 100vw !important;
+    position: relative;
+    margin: 0;
+    padding: 0;
+  }
+
+  .container {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 0 16px !important;
+    box-sizing: border-box !important;
+  }
+
+  /* Header & Menú Móvil */
+  .site-header {
+    height: 70px !important;
+    width: 100% !important;
+    left: 0 !important;
+    top: 0 !important;
+  }
+
+  .header-container {
+    height: 70px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    width: 100% !important;
+    padding: 0 16px !important;
+  }
+
+  .header-brand {
+    max-width: 70% !important;
+  }
+
+  .header-logo-img {
+    height: 38px !important;
+    max-width: 100% !important;
+    object-fit: contain !important;
+  }
+
+  .navbar-nav {
+    display: none;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    background: rgba(0, 34, 153, 0.98);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    flex-direction: column;
+    padding: 24px 20px;
+    gap: 14px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+    border-bottom: 2px solid rgba(255, 255, 255, 0.15);
+    z-index: 1005;
+  }
+
+  .navbar-nav.open {
+    display: flex;
+  }
+
+  .nav-link {
+    font-size: 1.15rem !important;
+    padding: 10px 0;
+    width: 100%;
+    text-align: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .nav-link::after {
+    display: none;
+  }
+
+  .mobile-toggle {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 44px !important;
+    height: 44px !important;
+    font-size: 1.6rem !important;
+    flex-shrink: 0 !important;
+  }
+
+  /* Hero Section */
+  .hero-section {
+    padding-top: 85px !important;
+    padding-bottom: 35px !important;
+    width: 100% !important;
+    overflow: hidden !important;
+  }
+
+  .hero-content {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 0 4px !important;
+    box-sizing: border-box !important;
+  }
+
+  .hero-main-logo {
+    width: 88% !important;
+    max-width: 320px !important;
+    height: auto !important;
+    margin: 0 auto 20px auto !important;
+    display: block !important;
+    object-fit: contain !important;
+  }
+
+  .hero-cta-group {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin-top: 15px !important;
+    margin-bottom: 20px !important;
+    padding: 0 !important;
+    gap: 12px !important;
+  }
+
+  .btn-capsule {
+    font-size: 1.05rem !important;
+    padding: 10px 24px !important;
+    width: auto !important;
+    max-width: 85% !important;
+    box-sizing: border-box !important;
+    white-space: normal !important;
+    word-break: break-word !important;
+    text-align: center !important;
+    line-height: 1.25 !important;
+    display: inline-flex !important;
+    margin: 0 auto !important;
+  }
+
+  /* Banner Hero */
+  .hero-banner-card {
+    grid-template-columns: 1fr !important;
+    padding: 22px 16px !important;
+    gap: 16px !important;
+    border-radius: 18px !important;
+    margin-top: 10px !important;
+    margin-bottom: 22px !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  .banner-left {
+    align-items: center !important;
+    text-align: center !important;
+    width: 100% !important;
+  }
+
+  .banner-line1 {
+    font-size: 1.65rem !important;
+  }
+
+  .banner-line2 {
+    font-size: 1.95rem !important;
+  }
+
+  .badge-red {
+    font-size: 1.3rem !important;
+    padding: 6px 14px !important;
+    margin: 6px auto 0 auto !important;
+    max-width: 100% !important;
+    white-space: normal !important;
+    text-align: center !important;
+  }
+
+  .banner-right {
+    text-align: center !important;
+    width: 100% !important;
+  }
+
+  .banner-right p {
+    font-size: 1.05rem !important;
+    line-height: 1.5 !important;
+  }
+
+  /* Lema */
+  .hero-motto {
+    margin-top: 5px !important;
+    margin-bottom: 20px !important;
+    width: 100% !important;
+  }
+
+  .hero-motto h1 {
+    font-size: 2.15rem !important;
+    line-height: 1.15 !important;
+  }
+
+  /* Video */
+  .hero-video-row {
+    grid-template-columns: 1fr !important;
+    gap: 16px !important;
+    margin-bottom: 20px !important;
+    width: 100% !important;
+  }
+
+  .hero-video-text p,
+  .hero-video-text p strong {
+    font-size: 1.15rem !important;
+    line-height: 1.4 !important;
+    text-align: center !important;
+  }
+
+  .hero-video-box {
+    width: 100% !important;
+    max-width: 100% !important;
+    border-radius: 14px !important;
+  }
+
+  .video-play-btn {
+    width: 52px !important;
+    height: 52px !important;
+    font-size: 1.35rem !important;
+  }
+
+  .hero-conoce-mas span {
+    font-size: 1.25rem !important;
+  }
+
+  /* Pill Badges Generales - Más grandes y en una sola línea */
+  .section-pill-badge {
+    font-size: clamp(1.35rem, 5.2vw, 1.85rem) !important;
+    padding: 10px 24px !important;
+    white-space: nowrap !important;
+    max-width: 96vw !important;
+    display: inline-block !important;
+    line-height: 1.25 !important;
+  }
+
+  /* ¿Qué es? */
+  .section-white-bg {
+    padding: 40px 0 !important;
+  }
+
+  .card-with-overlapping-badge {
+    margin: 25px auto 35px auto !important;
+    padding-top: 30px !important;
+    width: 100% !important;
+  }
+
+  /* ¿Qué es el Fondo MIB 2026? (en una sola línea, que no baje) */
+  .section-badge-que-es,
+  .card-with-overlapping-badge .section-pill-badge {
+    white-space: nowrap !important;
+    font-size: clamp(1.22rem, 5vw, 1.75rem) !important;
+    padding: 9px 18px !important;
+    max-width: 96vw !important;
+    letter-spacing: -0.3px;
+    display: inline-block !important;
+  }
+
+  /* ¿En qué se pueden usar estos fondos? */
+  .section-badge-usos {
+    white-space: nowrap !important;
+    font-size: clamp(1.18rem, 4.5vw, 1.65rem) !important;
+    padding: 8px 16px !important;
+    max-width: 96vw !important;
+    letter-spacing: -0.2px;
+  }
+
+  /* Requisitos */
+  #requisitos .section-pill-badge {
+    font-size: clamp(1.45rem, 5.8vw, 1.95rem) !important;
+    padding: 10px 28px !important;
+    white-space: nowrap !important;
+  }
+
+  /* Postulación */
+  #kit-postulacion .section-pill-badge {
+    font-size: clamp(1.45rem, 5.8vw, 1.95rem) !important;
+    padding: 10px 28px !important;
+    white-space: nowrap !important;
+  }
+
+  /* ¿Dónde y cómo postular? */
+  #como-postular .section-pill-badge {
+    font-size: clamp(1.28rem, 5.1vw, 1.8rem) !important;
+    padding: 10px 22px !important;
+    white-space: nowrap !important;
+  }
+
+  /* Preguntas frecuentes */
+  #faq .section-pill-badge {
+    font-size: clamp(1.32rem, 5.3vw, 1.85rem) !important;
+    padding: 10px 24px !important;
+    white-space: nowrap !important;
+  }
+
+  .info-card-bordered {
+    padding: 34px 16px 20px 16px !important;
+    border-radius: 16px !important;
+    width: 100% !important;
+  }
+
+  .info-card-bordered h3 {
+    font-size: 1.25rem !important;
+    margin-top: 0.8rem !important;
+    word-break: break-word !important;
+    line-height: 1.25 !important;
+  }
+
+  .info-card-bordered p,
+  .info-card-bordered p strong {
+    font-size: 1.05rem !important;
+  }
+
+  .fondos-usos-list {
+    margin-top: 25px !important;
+    gap: 18px !important;
+    width: 100% !important;
+  }
+
+  .uso-item {
+    gap: 12px !important;
+  }
+
+  .uso-arrow {
+    font-size: 1.3rem !important;
+  }
+
+  .uso-content h4 {
+    font-size: 1.3rem !important;
+  }
+
+  .uso-content p {
+    font-size: 1rem !important;
+  }
+
+  /* Requisitos */
+  .section-curved-blue {
+    padding: 120px 0 100px 0 !important;
+    margin-top: 0 !important;
+    overflow: hidden !important;
+  }
+
+  .section-curved-blue::before {
+    top: -45px !important;
+    height: 185px !important;
+    width: 125% !important;
+    max-width: none !important;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    pointer-events: none !important;
+  }
+
+  .section-curved-blue::after {
+    bottom: -45px !important;
+    height: 125px !important;
+    width: 125% !important;
+    max-width: none !important;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    pointer-events: none !important;
+  }
+
+  #requisitos .section-badge-wrapper {
+    margin-top: -112px !important;
+    margin-bottom: 15px !important;
+  }
+
+  .section-title-white {
+    font-size: 1.85rem !important;
+    padding-top: 35px !important;
+    padding-bottom: 0 !important;
+    margin-top: 25px !important;
+    margin-bottom: 22px !important;
+    word-break: break-word !important;
+    line-height: 1.2 !important;
+  }
+
+  .participar-banner {
+    margin-top: 20px !important;
+    margin-bottom: 0 !important;
+    padding-bottom: 35px !important;
+    text-align: center !important;
+  }
+
+  .participar-banner h3 {
+    font-size: 1.85rem !important;
+    padding-bottom: 25px !important;
+    margin-bottom: 10px !important;
+    padding-left: 10px !important;
+    padding-right: 10px !important;
+    word-break: break-word !important;
+    line-height: 1.2 !important;
+  }
+
+  /* Kit */
+  .section-kit {
+    padding: 15px 0 40px 0 !important;
+    background-color: #ffffff !important;
+  }
+
+  #kit-postulacion .section-badge-wrapper {
+    margin-top: -20px !important;
+    margin-bottom: 20px !important;
+  }
+
+  .kit-header {
+    margin-bottom: 24px !important;
+  }
+
+  .kit-header h2 {
+    font-size: 1.95rem !important;
+    word-break: break-word !important;
+    line-height: 1.2 !important;
+  }
+
+  .kit-header p {
+    font-size: 0.98rem !important;
+  }
+
+  .kit-cards-grid {
+    grid-template-columns: 1fr !important;
+    gap: 16px !important;
+    margin-bottom: 30px !important;
+    width: 100% !important;
+  }
+
+  .kit-download-card {
+    padding: 18px 14px !important;
+    border-radius: 14px !important;
+    width: 100% !important;
+  }
+
+  .kit-card-info h4 {
+    font-size: 1.15rem !important;
+  }
+
+  .kit-card-info p {
+    font-size: 0.92rem !important;
+  }
+
+  .btn-download-kit {
+    font-size: 0.92rem !important;
+    width: 100% !important;
+  }
+
+  /* Documentación */
+  .documentacion-layout {
+    flex-direction: row !important;
+    align-items: stretch !important;
+    border-radius: 16px !important;
+    width: 100% !important;
+  }
+
+  .doc-sidebar-strip {
+    width: 44px !important;
+    flex-shrink: 0 !important;
+    height: auto !important;
+    align-self: stretch !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 0 !important;
+  }
+
+  .doc-vertical-title {
+    writing-mode: vertical-rl !important;
+    transform: rotate(180deg) !important;
+    font-size: 1.15rem !important;
+    letter-spacing: 3px !important;
+    white-space: nowrap !important;
+  }
+
+  .doc-content-body {
+    flex-grow: 1 !important;
+    min-width: 0 !important;
+    padding: 18px 12px 18px 14px !important;
+    width: auto !important;
+  }
+
+  .doc-group-title {
+    font-size: 0.92rem !important;
+    padding: 5px 12px !important;
+    margin-bottom: 14px !important;
+  }
+
+  .doc-step-name {
+    font-size: 0.95rem !important;
+  }
+
+  .doc-step-desc {
+    font-size: 0.9rem !important;
+  }
+
+  /* Postulación */
+  .section-postulacion-azul {
+    padding: 120px 0 100px 0 !important;
+    margin-top: 0 !important;
+    overflow: hidden !important;
+    width: 100% !important;
+    margin-left: 0 !important;
+    border-radius: 0 !important;
+    position: relative !important;
+  }
+
+  .section-postulacion-azul::before {
+    content: '';
+    position: absolute;
+    top: -45px !important;
+    height: 185px !important;
+    width: 125% !important;
+    max-width: none !important;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    background-color: #ffffff !important;
+    border-radius: 0 0 50% 50% !important;
+    z-index: 1 !important;
+    pointer-events: none !important;
+  }
+
+  .section-postulacion-azul::after {
+    content: '';
+    position: absolute;
+    bottom: -45px !important;
+    height: 125px !important;
+    width: 125% !important;
+    max-width: none !important;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    background-color: #ffffff !important;
+    border-radius: 50% 50% 0 0 !important;
+    z-index: 1 !important;
+    pointer-events: none !important;
+  }
+
+  #como-postular .section-badge-wrapper {
+    margin-top: -112px !important;
+    margin-bottom: 15px !important;
+    position: relative !important;
+    z-index: 10 !important;
+  }
+
+  .section-postulacion-azul .container {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 0 16px !important;
+    margin: 0 auto !important;
+  }
+
+  .postulacion-channels-grid {
+    grid-template-columns: 1fr !important;
+    gap: 28px !important;
+    margin-top: 45px !important;
+    padding-top: 25px !important;
+    margin-bottom: 30px !important;
+    width: 100% !important;
+  }
+
+  .postulacion-box {
+    padding: 38px 12px 18px 12px !important;
+    border-radius: 16px !important;
+    width: 100% !important;
+  }
+
+  .postulacion-pill-header {
+    font-size: 1.05rem !important;
+    padding: 5px 16px !important;
+    top: -14px !important;
+  }
+
+  .postulacion-box p,
+  .postulacion-box p strong {
+    font-size: 1.35rem !important;
+    line-height: 1.45 !important;
+  }
+
+  .address-title {
+    font-size: 1.05rem !important;
+  }
+
+  .address-schedule {
+    font-size: 0.92rem !important;
+  }
+
+  /* FAQ */
+  .section-faq {
+    padding: 15px 0 40px 0 !important;
+    margin-top: 0 !important;
+    border-radius: 0 !important;
+    width: 100% !important;
+    margin-left: 0 !important;
+    background-color: #ffffff !important;
+    position: relative !important;
+  }
+
+  #faq .section-badge-wrapper {
+    margin-top: -20px !important;
+    margin-bottom: 25px !important;
+    position: relative !important;
+    z-index: 10 !important;
+  }
+
+  .section-faq .container {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 0 16px !important;
+    margin: 0 auto !important;
+  }
+
+  .faq-list {
+    gap: 18px !important;
+  }
+
+  .faq-question {
+    font-size: 1.05rem !important;
+  }
+
+  .faq-answer,
+  .faq-answer strong {
+    font-size: 0.95rem !important;
+    padding-left: 16px !important;
+  }
+
+  .footer-strip-img {
+    max-width: 100% !important;
+    height: auto !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-main-logo {
+    width: 90% !important;
+    max-width: 290px !important;
+  }
+
+  .btn-capsule {
+    font-size: 0.98rem !important;
+    padding: 11px 12px !important;
+  }
+
+  .banner-line1 {
+    font-size: 1.15rem !important;
+  }
+
+  .banner-line2 {
+    font-size: 1.35rem !important;
+  }
+
+  .hero-motto h1 {
+    font-size: 1.45rem !important;
+  }
+
+  .section-title-white {
+    font-size: 1.4rem !important;
+  }
+
+  .participar-banner h3 {
+    font-size: 1.25rem !important;
+  }
+
+  .info-card-bordered h3 {
+    font-size: 1.25rem !important;
+  }
+
+  .postulacion-box p,
+  .postulacion-box p strong {
+    font-size: 1.25rem !important;
+    line-height: 1.4 !important;
+  }
+
+  .section-curved-blue,
+  .section-postulacion-azul {
+    padding: 115px 0 80px 0 !important;
+  }
+
+  .section-curved-blue::before,
+  .section-postulacion-azul::before {
+    top: -42px !important;
+    height: 175px !important;
+    width: 128% !important;
+  }
+
+  .section-curved-blue::after,
+  .section-postulacion-azul::after {
+    bottom: -42px !important;
+    height: 120px !important;
+    width: 128% !important;
+  }
+
+  #requisitos .section-badge-wrapper,
+  #como-postular .section-badge-wrapper {
+    margin-top: -108px !important;
+  }
+
+  .section-kit,
+  .section-faq {
+    padding: 15px 0 40px 0 !important;
+  }
+
+  #kit-postulacion .section-badge-wrapper,
+  #faq .section-badge-wrapper {
+    margin-top: -18px !important;
+  }
+}

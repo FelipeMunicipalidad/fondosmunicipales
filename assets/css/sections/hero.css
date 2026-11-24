@@ -1,0 +1,298 @@
+/* ==========================================================================
+   SECCIÓN: HERO / PORTADA
+   ========================================================================== */
+.hero-section {
+  position: relative;
+  background: var(--color-primary, #0033cc);
+  background-image: linear-gradient(180deg, rgba(0, 39, 180, 0.1) 0%, rgba(0, 24, 120, 0.2) 100%), url('../../images/bg_hero_cordillera.jpg');
+  background-size: cover;
+  background-position: center bottom;
+  background-repeat: no-repeat;
+  color: #ffffff;
+  padding-top: 130px;
+  padding-bottom: 70px;
+  text-align: center;
+  overflow: hidden;
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.hero-main-logo {
+  width: 100%;
+  max-width: 720px;
+  height: auto;
+  margin-bottom: 36px;
+  filter: drop-shadow(0 10px 25px rgba(0, 0, 0, 0.2));
+  animation: fadeInDown 0.8s ease-out;
+}
+
+.hero-cta-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.btn-capsule {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 16px 36px;
+  border-radius: var(--radius-pill, 9999px);
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-align: center;
+  cursor: pointer;
+  transition: var(--transition, all 0.3s ease);
+  text-decoration: none;
+}
+
+.btn-capsule-outline {
+  background: transparent;
+  color: #ffffff;
+  border: 3px solid #ffffff;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+}
+
+.btn-capsule-outline:hover {
+  background: #ffffff;
+  color: var(--color-primary, #0033cc);
+  transform: translateY(-3px);
+}
+
+.scroll-indicator-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border: 2px solid rgba(255, 255, 255, 0.8);
+  border-radius: 50%;
+  color: #ffffff;
+  font-size: 1.1rem;
+  margin: 10px 0 25px 0;
+  animation: bounceDown 2s infinite;
+}
+
+/* Banner Destacado Hero ("EN COMUNIDAD TRANSFORMAMOS NUESTROS BARRIOS") */
+.hero-banner-card {
+  width: 100%;
+  max-width: 1140px;
+  background: rgba(0, 85, 255, 0.45);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-radius: var(--radius-card, 24px);
+  padding: 32px 48px;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 48px;
+  text-align: left;
+  margin-top: 15px;
+  margin-bottom: 45px;
+}
+
+.banner-left {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.banner-line1 {
+  font-size: 2.5rem;
+  font-weight: 300;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.banner-line2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1.1;
+  text-transform: uppercase;
+  color: #ffffff;
+}
+
+.badge-red {
+  display: inline-block;
+  background-color: var(--color-accent-red, #e6001a);
+  color: #ffffff;
+  padding: 7px 18px;
+  border-radius: var(--radius-pill, 9999px);
+  font-size: 1.8rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-top: 6px;
+  width: fit-content;
+}
+
+.banner-right p {
+  font-size: 1.4rem;
+  font-weight: 400;
+  font-style: italic;
+  line-height: 1.55;
+  color: rgba(255, 255, 255, 0.95);
+}
+
+/* Titular ¡El Municipio la hace REALIDAD CONTIGO! */
+.hero-motto {
+  margin-top: 10px;
+  margin-bottom: 35px;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.hero-motto h1 {
+  line-height: 1.05;
+  margin: 0;
+  padding: 0;
+}
+
+/* Video de Presentación */
+.hero-video-row {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 40px;
+  align-items: center;
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto 30px auto;
+  text-align: left;
+}
+
+.hero-video-text {
+  font-size: 2rem;
+  line-height: 2rem;
+  color: #ffffff;
+}
+
+.hero-video-text strong {
+  font-weight: 700;
+}
+
+.hero-video-box {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 3px solid rgba(255, 255, 255, 0.85);
+  border-radius: var(--radius-card, 24px);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.25);
+  cursor: pointer;
+  transition: var(--transition, all 0.3s ease);
+}
+
+.hero-video-box:hover {
+  transform: scale(1.02);
+  border-color: #ffffff;
+}
+
+.video-play-btn {
+  width: 64px;
+  height: 64px;
+  background: rgba(255, 255, 255, 0.9);
+  color: var(--color-primary, #0033cc);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  padding-left: 4px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.hero-conoce-mas {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+/* ==========================================================================
+   RESPONSIVE MÓVIL HERO
+   ========================================================================== */
+@media (max-width: 768px) {
+  .hero-section {
+    padding-top: 85px !important;
+    width: 100% !important;
+    overflow: hidden !important;
+  }
+  .hero-main-logo {
+    width: 88% !important;
+    max-width: 310px !important;
+    height: auto !important;
+    margin: 0 auto 20px auto !important;
+    display: block !important;
+  }
+  .hero-cta-group {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 0 !important;
+    gap: 12px !important;
+    margin-top: 25px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+  }
+  .btn-capsule {
+    font-size: 1.05rem !important;
+    padding: 10px 24px !important;
+    width: auto !important;
+    max-width: 82% !important;
+    white-space: normal !important;
+    text-align: center !important;
+    gap: 8px !important;
+    display: inline-flex !important;
+    margin: 0 auto !important;
+  }
+  .hero-banner-card {
+    grid-template-columns: 1fr !important;
+    padding: 22px 16px !important;
+    width: 100% !important;
+    gap: 16px !important;
+  }
+  .banner-line1 {
+    font-size: 1.65rem !important;
+  }
+  .banner-line2 {
+    font-size: 1.95rem !important;
+  }
+  .badge-red {
+    font-size: 1.3rem !important;
+    padding: 6px 14px !important;
+    margin: 6px auto 0 auto !important;
+  }
+  .hero-motto h1 {
+    font-size: 2.15rem !important;
+    line-height: 1.15 !important;
+  }
+  .hero-video-row {
+    grid-template-columns: 1fr !important;
+    gap: 20px !important;
+  }
+  .hero-video-text {
+    font-size: 1.35rem !important;
+    line-height: 1.4 !important;
+  }
+  .hero-video-text strong {
+    font-size: 1.35rem !important;
+  }
+  .hero-conoce-mas span {
+    font-size: 1.6rem !important;
+  }
+}

@@ -1,0 +1,83 @@
+/* ==========================================================================
+   SECCIÓN: FOOTER INSTITUCIONAL & MODAL DE VIDEO
+   ========================================================================== */
+.site-footer {
+  background-color: #ffffff;
+  padding: 40px 0 24px 0;
+  border-top: 1px solid rgba(0, 51, 204, 0.1);
+  text-align: center;
+}
+
+.footer-logos-row {
+  margin-bottom: 24px;
+}
+
+.footer-logo-card {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.footer-strip-img {
+  max-width: 100%;
+  width: auto;
+  height: auto;
+  max-height: 115px;
+  object-fit: contain;
+}
+
+.footer-bottom-bar p {
+  color: var(--color-text-muted, #777777);
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+/* Modal de Video Institucional */
+.video-modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  z-index: 2000;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.video-modal.active {
+  display: flex;
+}
+
+.video-modal-content {
+  position: relative;
+  width: 100%;
+  max-width: 860px;
+  aspect-ratio: 16 / 9;
+  background: #000000;
+  border-radius: var(--radius-card, 16px);
+  overflow: hidden;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+
+.video-close-btn {
+  position: absolute;
+  top: -45px;
+  right: 0;
+  background: none;
+  border: none;
+  color: #ffffff;
+  font-size: 2.2rem;
+  cursor: pointer;
+  line-height: 1;
+}
+
+@media (max-width: 768px) {
+  .footer-strip-img {
+    max-height: 65px;
+  }
+}

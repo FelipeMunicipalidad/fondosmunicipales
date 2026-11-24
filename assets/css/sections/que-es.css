@@ -1,0 +1,183 @@
+/* ==========================================================================
+   SECCIÓN: ¿QUÉ ES EL FONDO MIB 2026? Y USOS DEL FONDO
+   ========================================================================== */
+.section-white-bg {
+  background-color: #ffffff;
+  padding: 70px 0;
+}
+
+/* Badges Rojos Generales */
+.section-badge-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.section-pill-badge {
+  display: inline-block;
+  background-color: var(--color-accent-red, #e6001a);
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 1.45rem;
+  padding: 10px 36px;
+  border-radius: var(--radius-pill, 9999px);
+  box-shadow: 0 4px 15px rgba(230, 0, 26, 0.25);
+  text-align: center;
+}
+
+.section-circle-arrow {
+  width: 32px;
+  height: 32px;
+  border: 2px solid var(--color-text-muted, #555555);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text-muted, #555555);
+  font-size: 0.9rem;
+  margin-top: 10px;
+}
+
+/* Tarjeta con Badge Superpuesto */
+.card-with-overlapping-badge {
+  position: relative;
+  max-width: 960px;
+  margin: 40px auto 60px auto;
+  padding-top: 35px;
+}
+
+.card-with-overlapping-badge .section-badge-wrapper {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translate(-50%, -10%);
+  z-index: 2;
+  margin-bottom: 0;
+}
+
+.card-with-overlapping-badge .section-pill-badge,
+.section-badge-que-es,
+.section-badge-usos {
+  box-shadow: 0 10px 25px rgba(230, 0, 26, 0.35);
+  white-space: nowrap !important;
+  text-align: center;
+}
+
+.info-card-bordered {
+  position: relative;
+  background: #ffffff;
+  border: 3.5px solid var(--color-primary, #0033cc);
+  border-radius: var(--radius-card, 24px);
+  padding: 48px 48px 40px 48px;
+  max-width: 960px;
+  margin: 0 auto;
+  box-shadow: var(--shadow-subtle, 0 10px 30px rgba(0,0,0,0.06));
+}
+
+.info-card-bordered h3 {
+  color: var(--color-primary, #0033cc);
+  font-size: 1.95rem;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.info-card-bordered p {
+  font-size: 1.25rem;
+  line-height: 1.6;
+  font-style: italic;
+  color: var(--color-text-muted, #555555);
+}
+
+.info-card-bordered p strong {
+  font-style: normal;
+  font-weight: 700;
+  color: var(--color-text-dark, #222222);
+}
+
+/* Lista de Usos del Fondo */
+.fondos-usos-list {
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.uso-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.uso-arrow {
+  font-size: 2rem;
+  color: var(--color-primary, #0033cc);
+  line-height: 1.1;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.uso-content h4 {
+  font-size: 1.55rem;
+  font-weight: 700;
+  color: var(--color-text-dark, #222222);
+  margin-bottom: 4px;
+}
+
+.uso-content p {
+  font-size: 1.2rem;
+  font-style: italic;
+  color: var(--color-text-muted, #555555);
+}
+
+/* ==========================================================================
+   RESPONSIVE MÓVIL ¿QUÉ ES?
+   ========================================================================== */
+@media (max-width: 768px) {
+  .section-pill-badge {
+    font-size: clamp(1.35rem, 5.2vw, 1.85rem) !important;
+    padding: 10px 24px !important;
+    max-width: 96vw !important;
+    white-space: nowrap !important;
+    display: inline-block !important;
+    line-height: 1.25 !important;
+  }
+  .section-badge-que-es,
+  .card-with-overlapping-badge .section-pill-badge {
+    white-space: nowrap !important;
+    font-size: clamp(1.22rem, 5vw, 1.75rem) !important;
+    padding: 9px 18px !important;
+    max-width: 96vw !important;
+    letter-spacing: -0.3px;
+    display: inline-block !important;
+  }
+  .section-badge-usos {
+    white-space: nowrap !important;
+    font-size: clamp(1.18rem, 4.5vw, 1.65rem) !important;
+    padding: 8px 16px !important;
+    max-width: 96vw !important;
+    letter-spacing: -0.2px;
+  }
+  .info-card-bordered h3 {
+    font-size: 1.35rem !important;
+    margin-top: 0.8rem !important;
+    line-height: 1.25 !important;
+  }
+  .info-card-bordered p,
+  .info-card-bordered p strong {
+    font-size: 1.25rem !important;
+  }
+  .uso-content h4 {
+    font-size: 1.3rem !important;
+  }
+  .uso-content p {
+    font-size: 1rem !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .info-card-bordered h3 {
+    font-size: 1.25rem !important;
+  }
+}
