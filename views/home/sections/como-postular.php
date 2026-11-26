@@ -9,9 +9,6 @@
       <div class="section-pill-badge Zilla_Slab-Bold-700" style="font-size: 2.3rem; ">
         ¿Dónde y cómo postular?
       </div>
-      <div class="section-circle-arrow" >
-        <i class="fa-solid fa-chevron-down"></i>
-      </div>
     </div>
 
     <div class="postulacion-channels-grid" style="margin-top: 120px; margin-bottom: 80px;">
@@ -42,7 +39,7 @@
             <i class="fa-solid fa-location-dot"></i> Av. Concha y Toro #1820.
           </div>
           <div class="address-schedule Jost-Regular-400" style="font-size: 1.15rem;">
-            <i class="fa-regular fa-clock"></i> Lunes a Viernes de 08:30 a 13:30 hrs.
+            <i class="fa-regular fa-clock"></i> Lunes a Viernes de 08:30 a 17:18 hrs.
           </div>
         </div>
       </div>

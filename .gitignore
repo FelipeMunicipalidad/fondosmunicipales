@@ -1,0 +1,13 @@
+# Configuración local sensible / dependiente del entorno
+lib/Conf.class.php
+
+# Archivos de subida / documentos locales
+assets/docs/*.zip
+assets/docs/*.rar
+assets/docs/*.pdf
+
+# Archivos del sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

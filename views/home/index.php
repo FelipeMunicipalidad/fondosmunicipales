@@ -7,7 +7,9 @@
 
 $imagesPath = Conf::imagesPath();
 $urlPostulacion = Conf::urlPostulacion();
-$urlKit = Conf::urlKit();
+$urlDescargaBases = Conf::urlDescargaBases();
+$urlDescargaAnexos = Conf::urlDescargaAnexos();
+$urlVideo = Conf::urlVideo();
 ?>
 <!DOCTYPE html>
 <html lang="es">
@@ -30,9 +32,9 @@ $urlKit = Conf::urlKit();
   <link rel="stylesheet" href="assets/css/sections/header.css?v=1.1">
   <link rel="stylesheet" href="assets/css/sections/hero.css?v=1.3">
   <link rel="stylesheet" href="assets/css/sections/que-es.css?v=1.1">
-  <link rel="stylesheet" href="assets/css/sections/requisitos.css?v=1.4">
-  <link rel="stylesheet" href="assets/css/sections/kit-postulacion.css?v=1.1">
-  <link rel="stylesheet" href="assets/css/sections/como-postular.css?v=1.5">
+  <link rel="stylesheet" href="assets/css/sections/requisitos.css?v=1.5">
+  <link rel="stylesheet" href="assets/css/sections/kit-postulacion.css?v=1.5">
+  <link rel="stylesheet" href="assets/css/sections/como-postular.css?v=1.6">
   <link rel="stylesheet" href="assets/css/sections/faq.css?v=1.1">
   <link rel="stylesheet" href="assets/css/sections/footer.css?v=1.2">
 </head>
@@ -50,7 +52,6 @@ $urlKit = Conf::urlKit();
   require_once __DIR__ . '/sections/como-postular.php';
   require_once __DIR__ . '/sections/faq.php';
   require_once __DIR__ . '/sections/footer.php';
-  require_once __DIR__ . '/sections/video-modal.php';
   ?>
 
   <!-- Scripts Globales -->

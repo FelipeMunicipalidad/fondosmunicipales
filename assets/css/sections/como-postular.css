@@ -135,7 +135,7 @@
     white-space: nowrap !important;
   }
   .section-postulacion-azul {
-    padding: 120px 0 100px 0 !important;
+    padding: 160px 0 100px 0 !important;
     margin-top: 0 !important;
     overflow: hidden !important;
     width: 100% !important;
@@ -180,17 +180,17 @@
     z-index: 2 !important;
   }
   #como-postular .section-badge-wrapper {
-    margin-top: -115px !important;
+    margin-top: -155px !important;
     margin-bottom: 20px !important;
     position: relative !important;
     z-index: 10 !important;
   }
   .postulacion-channels-grid {
-    margin-top: 45px !important;
-    padding-top: 25px !important;
+    margin-top: 55px !important;
+    padding-top: 35px !important;
     margin-bottom: 30px !important;
     grid-template-columns: 1fr !important;
-    gap: 28px !important;
+    gap: 36px !important;
     width: 100% !important;
   }
   .postulacion-box {

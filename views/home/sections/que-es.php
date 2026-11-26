@@ -33,24 +33,40 @@
       <div class="uso-item">
         <div class="uso-arrow"><i class="fa-solid fa-arrow-right-long"></i></div>
         <div class="uso-content">
-          <h4 class="Zilla_Slab-Bold-700" style="font-size: 1.55rem;">Mejoramiento de plazas y áreas verdes</h4>
-          <p class="Jost-Regular-400" style="font-size: 1.2rem;">Jardines, arbolado, zonas de descanso.</p>
+          <h4 class="Zilla_Slab-Bold-700" style="font-size: 1.55rem;">Iluminación</h4>
+          <p class="Jost-Regular-400" style="font-size: 1.2rem;">Más luz y seguridad en calles y espacios públicos.</p>
         </div>
       </div>
 
       <div class="uso-item">
         <div class="uso-arrow"><i class="fa-solid fa-arrow-right-long"></i></div>
         <div class="uso-content">
-          <h4 class="Zilla_Slab-Bold-700" style="font-size: 1.55rem;">Espacios comunitarios</h4>
-          <p class="Jost-Regular-400" style="font-size: 1.2rem;">Hermoseamiento de fachadas, pintura de murales, iluminación de entornos comunales.</p>
+          <h4 class="Zilla_Slab-Bold-700" style="font-size: 1.55rem;">Áreas verdes</h4>
+          <p class="Jost-Regular-400" style="font-size: 1.2rem;">Arborización, jardines y recuperación de espacios abandonados.</p>
         </div>
       </div>
 
       <div class="uso-item">
         <div class="uso-arrow"><i class="fa-solid fa-arrow-right-long"></i></div>
         <div class="uso-content">
-          <h4 class="Zilla_Slab-Bold-700" style="font-size: 1.55rem;">Mobiliario e infraestructura barrial</h4>
-          <p class="Jost-Regular-400" style="font-size: 1.2rem;">Juegos, bancas, señalética, huertos comunitarios y recuperación de microbasurales.</p>
+          <h4 class="Zilla_Slab-Bold-700" style="font-size: 1.55rem;">Equipamiento en plaza</h4>
+          <p class="Jost-Regular-400" style="font-size: 1.2rem;">Juegos infantiles, zonas descanso y circuitos de calistenia.</p>
+        </div>
+      </div>
+
+      <div class="uso-item">
+        <div class="uso-arrow"><i class="fa-solid fa-arrow-right-long"></i></div>
+        <div class="uso-content">
+          <h4 class="Zilla_Slab-Bold-700" style="font-size: 1.55rem;">Mejoramiento vial</h4>
+          <p class="Jost-Regular-400" style="font-size: 1.2rem;">Reparación de veredas y calzadas o instalación de reductores de velocidad en pasajes.</p>
+        </div>
+      </div>
+
+      <div class="uso-item">
+        <div class="uso-arrow"><i class="fa-solid fa-arrow-right-long"></i></div>
+        <div class="uso-content">
+          <h4 class="Zilla_Slab-Bold-700" style="font-size: 1.55rem;">Televigilancia comunitaria</h4>
+          <p class="Jost-Regular-400" style="font-size: 1.2rem;">Cámaras de seguridad para organizaciones vecinales.</p>
         </div>
       </div>
 

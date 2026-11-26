@@ -13,7 +13,7 @@
         Postula aquí con Clave Única
       </a>
       <a href="#kit-postulacion" class="btn-capsule btn-capsule-outline Zilla_Slab-Bold-700">
-        Descargar kit de postulación
+        Descargar anexos de postulación
       </a>
     </div>
 
@@ -30,7 +30,7 @@
       </div>
       <div class="banner-right">
         <p class="Averta-Italic-400" style="font-size: 1.4rem;">
-          Este año, los fondos concursables se renuevan para enfocarse en lo que nos une: la recuperación y hermoseamiento de nuestros espacios públicos. Si tienes una idea para mejorar tu plaza, pasaje o entorno.
+          Este año, los fondos concursables se renuevan para enfocarse en lo que nos une: la recuperación y hermoseamiento de nuestros espacios públicos. Si quieres mejorar tu plaza, calle o entorno con alguno de los kits del catálogo, ¡postula!
         </p>
       </div>
     </div>
@@ -64,3 +64,11 @@
 
   </div>
 </section>
+
+<!-- Modal de Video Institucional -->
+<div class="video-modal" id="videoModal">
+  <div class="video-modal-content">
+    <button class="video-close-btn" id="videoCloseBtn" aria-label="Cerrar video">&times;</button>
+    <iframe id="videoFrame" width="100%" height="100%" src="<?php echo $urlVideo; ?>" title="Video Institucional MIB" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+  </div>
+</div>

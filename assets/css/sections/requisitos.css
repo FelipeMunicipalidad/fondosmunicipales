@@ -183,7 +183,7 @@
     white-space: nowrap !important;
   }
   .section-curved-blue {
-    padding: 120px 0 100px 0 !important;
+    padding: 160px 0 100px 0 !important;
     margin-top: 0 !important;
     overflow: hidden !important;
     width: 100% !important;
@@ -228,14 +228,14 @@
     z-index: 2 !important;
   }
   #requisitos .section-badge-wrapper {
-    margin-top: -115px !important;
+    margin-top: -155px !important;
     margin-bottom: 20px !important;
     position: relative !important;
     z-index: 10 !important;
   }
   .section-title-white {
     font-size: 1.85rem !important;
-    padding-top: 35px !important;
+    padding-top: 75px !important;
     padding-bottom: 0 !important;
     margin-top: 25px !important;
     margin-bottom: 22px !important;

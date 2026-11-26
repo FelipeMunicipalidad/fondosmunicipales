@@ -28,11 +28,11 @@
       <div class="faq-item">
         <div class="faq-question">
           <span class="faq-arrow"><i class="fa-solid fa-arrow-right-long"></i></span>
-          <h3 class="Zilla_Slab-Bold-700" style="font-size: 1.45rem;">¿QUÉ PASA SI EL ESPACIO A INTERVENIR NO ES MUNICIPAL?</h3>
+          <h3 class="Zilla_Slab-Bold-700" style="font-size: 1.45rem;">¿QUÉ TIPO DE PROYECTOS PUEDO PRESENTAR?</h3>
         </div>
         <div class="faq-answer">
           <p class="Jost-Regular-400" style="font-size: 1.2rem;">
-            Te invitamos a <strong class="Jost-Bold-700" style="font-size: 1.2rem;">revisar el Reglamento de Postulación MIB 2026</strong> para conocer los tipos de terrenos o espacios comunes que pueden ser intervenidos.
+            Puedes presentar proyectos de mejoramiento de áreas verdes, juegos y equipamiento de calistenia en plazas, mejoramiento veredas y calzadas, instalación de reductores de velocidad, instalación de sistema de televigilancia comunitaria y luminarias.
           </p>
         </div>
       </div>

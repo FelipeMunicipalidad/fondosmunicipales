@@ -9,14 +9,11 @@
       <div class="section-pill-badge Zilla_Slab-Bold-700" style="font-size: 2.3rem;">
         Postulación
       </div>
-      <div class="section-circle-arrow">
-        <i class="fa-solid fa-chevron-down"></i>
-      </div>
     </div>
 
     <div class="kit-header">
-      <h2 class="Zilla_Slab-Bold-700" style="font-size: 2.5rem;">KIT DE POSTULACIÓN MIB 2026</h2>
-      <p class="Jost-Regular-400" style="font-size: 1.25rem;">Descarga aquí los documentos editables, anexos y reglamentos necesarios para armar tu proyecto.</p>
+      <h2 class="Zilla_Slab-Bold-700" style="font-size: 2.5rem;">DOCUMENTOS PARA PRESENTAR MI PROYECTO</h2>
+      <p class="Jost-Regular-400" style="font-size: 1.25rem;">Descarga aquí los documentos , anexos y reglamentos necesarios para armar tu proyecto.</p>
     </div>
 
     <!-- Tarjetas de Descarga del Kit -->
@@ -24,28 +21,19 @@
       <div class="kit-download-card">
         <div class="kit-card-icon"><i class="fa-solid fa-file-pdf"></i></div>
         <div class="kit-card-info">
-          <h4 class="Zilla_Slab-Bold-700" style="font-size: 1.25rem;">Reglamento MIB 2026</h4>
-          <p class="Jost-Regular-400" style="font-size: 0.95rem;">Bases técnicas, plazos y criterios de evaluación oficial.</p>
+          <h4 class="Zilla_Slab-Bold-700" style="font-size: 1.25rem;">BASES DE POSTULACIÓN</h4>
+          <p class="Jost-Regular-400" style="font-size: 0.95rem;">Objetivo del fondo, líneas de proyectos, catalogo de postulación, proceso de evaluación.</p>
         </div>
-        <a href="#" class="btn-download-kit Jost-Bold-700" style="font-size: 0.95rem;"><i class="fa-solid fa-arrow-down"></i> Descargar Bases</a>
+        <a href="<?php echo $urlDescargaBases; ?>" target="_blank" rel="noopener noreferrer" class="btn-download-kit Jost-Bold-700" style="font-size: 0.95rem;"><i class="fa-solid fa-arrow-down"></i> Descargar Bases</a>
       </div>
 
       <div class="kit-download-card">
         <div class="kit-card-icon"><i class="fa-solid fa-file-word"></i></div>
         <div class="kit-card-info">
-          <h4 class="Zilla_Slab-Bold-700" style="font-size: 1.25rem;">Formularios & Anexos</h4>
+          <h4 class="Zilla_Slab-Bold-700" style="font-size: 1.25rem;">Ficha de Postulación & Anexos</h4>
           <p class="Jost-Regular-400" style="font-size: 0.95rem;">Anexos 1, 3, 6, 7-A/B, 8 y 10-A.</p>
         </div>
-        <a href="#" class="btn-download-kit Jost-Bold-700" style="font-size: 0.95rem;"><i class="fa-solid fa-arrow-down"></i> Descargar Anexos</a>
-      </div>
-
-      <div class="kit-download-card">
-        <div class="kit-card-icon"><i class="fa-solid fa-users-viewfinder"></i></div>
-        <div class="kit-card-info">
-          <h4 class="Zilla_Slab-Bold-700" style="font-size: 1.25rem;">Nómina de Apoyo Comunitario</h4>
-          <p class="Jost-Regular-400" style="font-size: 0.95rem;">Plantilla para recolección de las 100 firmas de vecinos.</p>
-        </div>
-        <a href="#" class="btn-download-kit Jost-Bold-700" style="font-size: 0.95rem;"><i class="fa-solid fa-arrow-down"></i> Descargar Plantilla</a>
+        <a href="<?php echo $urlDescargaAnexos; ?>" target="_blank" rel="noopener noreferrer" class="btn-download-kit Jost-Bold-700" style="font-size: 0.95rem;"><i class="fa-solid fa-arrow-down"></i> Descargar Anexos</a>
       </div>
     </div>
 
@@ -55,58 +43,82 @@
         <h2 class="Zilla_Slab-Bold-700" style="font-size: 2.5rem;">¿QUÉ DOCUMENTOS NECESITO?</h2>
       </div>
 
-      <div class="documentacion-layout">
-        <!-- Franja Lateral Azul vertical -->
-        <div class="doc-sidebar-strip">
-          <span class="doc-vertical-title Zilla_Slab-Bold-700" style="font-size: 2.4rem;">DOCUMENTACIÓN</span>
+      <div class="documentacion-cards-container">
+        <!-- Recuadro 1: Persona Jurídica -->
+        <div class="documentacion-layout">
+          <!-- Franja Lateral Azul vertical -->
+          <div class="doc-sidebar-strip">
+            <span class="doc-vertical-title Zilla_Slab-Bold-700">DOCUMENTACIÓN</span>
+          </div>
+
+          <div class="doc-content-body">
+            <!-- Badge Título Persona Jurídica -->
+            <div class="doc-persona-badge">
+              <span class="Zilla_Slab-Bold-700">Persona Jurídica</span>
+            </div>
+
+            <ul class="doc-items-list">
+              <li>Vigencia del directorio de la organización emitida al año en curso de la postulación y vigente.</li>
+              <li>Cédula de identidad por ambos lados del presidente de la organización.</li>
+              <li>Anexo N°1 Ficha de Postulación al Fondo de Micro Inversión Barrial - MIB 2026.</li>
+              <li>Anexo N°3 Plano General o Croquis con ubicaciones exactas de la Ejecución del Proyecto.</li>
+              <li>Fotografías del espacio a intervenir y/o mejorar.</li>
+              <li>Anexo N°6 Declaración de Conocimiento, Aceptación de Bases y Compromiso con la Ejecución del Proyecto.</li>
+              <li>Anexo N°7-A Declaración Jurada Simple de Resguardo y Mantención (Para proyectos que cuenten con patrocinio de una organización territorial o funcional).</li>
+              <li>Anexo N°8 Declaración Jurada Simple de Probidad y Ausencia de Inhabilidades.</li>
+              <li>Anexo N°10-A Acta de validación y apoyo del proyecto expuesto en asamblea para postulación de persona jurídica.</li>
+            </ul>
+
+            <div class="doc-subbloque">
+              <p class="doc-subbloque-title">Para el caso de organizaciones que postulen al Sistema de Televigilancia Comunitaria, sólo podrán hacerlo Juntas de Vecinos o Comités de Adelanto y deberán agregar además los siguientes documentos:</p>
+              <ul class="doc-items-list">
+                <li>Anexo N°11 Autorización de uso de propiedad privada para instalación y operatividad de cámaras.</li>
+                <li>Anexo N°12 Protocolo de Gestión de Información para proyectos de cámaras.</li>
+              </ul>
+            </div>
+          </div>
         </div>
 
-        <div class="doc-content-body">
-          
-          <div class="doc-steps-list">
-            <div class="doc-step-item">
-              <span class="doc-step-name Jost-Bold-700" style="font-size: 1.15rem;">1- VIGENCIA DEL DIRECTORIO</span>
-              <span class="doc-step-desc Jost-Regular-400" style="font-size: 1.1rem;">Emitida durante el año en curso.</span>
-            </div>
-            <div class="doc-step-item">
-              <span class="doc-step-name Jost-Bold-700" style="font-size: 1.15rem;">2- CÉDULA DE IDENTIDAD</span>
-              <span class="doc-step-desc Jost-Regular-400" style="font-size: 1.1rem;">Fotocopia por ambos lados del/la presidente/a.</span>
-            </div>
-            <div class="doc-step-item">
-              <span class="doc-step-name Jost-Bold-700" style="font-size: 1.15rem;">3- FORMULARIOS OBLIGATORIOS</span>
-              <span class="doc-step-desc Jost-Regular-400" style="font-size: 1.1rem;">Anexos N° 1, 3, 6, 7-A, 8 (con certificados) y 10-A.</span>
-            </div>
-            <div class="doc-step-item">
-              <span class="doc-step-name Jost-Bold-700" style="font-size: 1.15rem;">4- REGISTRO FOTOGRÁFICO</span>
-              <span class="doc-step-desc Jost-Regular-400" style="font-size: 1.1rem;">Fotografías claras del espacio o entorno a intervenir.</span>
-            </div>
+        <!-- Recuadro 2: Persona Natural -->
+        <div class="documentacion-layout">
+          <!-- Franja Lateral Azul vertical -->
+          <div class="doc-sidebar-strip">
+            <span class="doc-vertical-title Zilla_Slab-Bold-700">DOCUMENTACIÓN</span>
           </div>
 
-          <div class="doc-separator-line"></div>
+          <div class="doc-content-body">
+            <!-- Badge Título Persona Natural -->
+            <div class="doc-persona-badge">
+              <span class="Zilla_Slab-Bold-700">Persona Natural</span>
+            </div>
 
-          <div class="doc-steps-list">
-            <div class="doc-step-item">
-              <span class="doc-step-name Jost-Bold-700" style="font-size: 1.15rem;">1- CÉDULA DE IDENTIDAD</span>
-              <span class="doc-step-desc Jost-Regular-400" style="font-size: 1.1rem;">Fotocopia por ambos lados del responsable del proyecto.</span>
+            <ul class="doc-items-list">
+              <li>Cédula de identidad por ambos lados del responsable del proyecto.</li>
+              <li>Documento que acredite domicilio en la comuna de Puente Alto del responsable del proyecto.</li>
+              <li>Anexo N°1 Ficha de Postulación al Fondo de Micro Inversión Barrial - MIB 2026.</li>
+              <li>Anexo N°3 Plano General o Croquis con ubicaciones exactas de la Ejecución del Proyecto.</li>
+              <li>Fotografías del espacio a intervenir y/o mejorar.</li>
+              <li>Anexo N°6 Declaración de Conocimiento, Aceptación de Bases y Compromiso con la Ejecución del Proyecto.</li>
+              <li>Anexo N°7-B Declaración Jurada Simple de Resguardo y Mantención (Para proyectos que cuenten con firmas de apoyo de la comunidad).</li>
+              <li>Anexo N°8 Declaración Jurada Simple de Probidad y Ausencia de Inhabilidades.</li>
+            </ul>
+
+            <div class="doc-subbloque">
+              <p class="doc-subbloque-title">Para el caso de postulaciones con RESPALDO VECINAL deberán agregar:</p>
+              <ul class="doc-items-list">
+                <li>Anexo N°5 Formato Planilla de Firmas Vecinales de apoyo al Proyecto.</li>
+                <li>Anexo N°15 Declaración Conocimiento Junta de Vecinos por Proyecto presentado por Persona Natural.</li>
+              </ul>
             </div>
-            <div class="doc-step-item">
-              <span class="doc-step-name Jost-Bold-700" style="font-size: 1.15rem;">2- ACREDITACIÓN DE DOMICILIO</span>
-              <span class="doc-step-desc Jost-Regular-400" style="font-size: 1.1rem;">Documento que certifique residencia en Puente Alto del responsable.</span>
-            </div>
-            <div class="doc-step-item">
-              <span class="doc-step-name Jost-Bold-700" style="font-size: 1.15rem;">3- FORMULARIOS OBLIGATORIOS</span>
-              <span class="doc-step-desc Jost-Regular-400" style="font-size: 1.1rem;">Anexos N° 1, 3, 6, 7-B y 8 (con certificados).</span>
-            </div>
-            <div class="doc-step-item">
-              <span class="doc-step-name Jost-Bold-700" style="font-size: 1.15rem;">4- DOCUMENTO DE RESPALDO</span>
-              <span class="doc-step-desc Jost-Regular-400" style="font-size: 1.1rem;">Carta de patrocinio de organización o nómina con 100 firmas de vecinos de distintos domicilios.</span>
-            </div>
-            <div class="doc-step-item">
-              <span class="doc-step-name Jost-Bold-700" style="font-size: 1.15rem;">5- REGISTRO FOTOGRÁFICO</span>
-              <span class="doc-step-desc Jost-Regular-400" style="font-size: 1.1rem;">Fotografías del espacio a recuperar o mejorar.</span>
+
+            <div class="doc-subbloque">
+              <p class="doc-subbloque-title">Para el caso de postulaciones con RESPALDO ORGANIZACIÓN COMUNITARIA deberán agregar:</p>
+              <ul class="doc-items-list">
+                <li>Anexo N°4 Carta de Patrocinio de Organización a Proyectos presentado por Persona Natural.</li>
+                <li>Anexo N°10-B Acta de validación y apoyo del proyecto expuesto en asamblea para postulación de personas naturales con patrocinio.</li>
+              </ul>
             </div>
           </div>
-
         </div>
       </div>
 

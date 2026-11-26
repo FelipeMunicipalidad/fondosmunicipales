@@ -9,9 +9,6 @@
       <div class="section-pill-badge Zilla_Slab-Bold-700" style="font-size: 2.3rem;">
         Requisitos
       </div>
-      <div class="section-circle-arrow">
-        <i class="fa-solid fa-chevron-down"></i>
-      </div>
     </div>
 
     <h2 class="section-title-white Zilla_Slab-Bold-700" style="font-size: 3.5rem; margin-top: 100px;">¿QUIÉNES PUEDEN POSTULAR?</h2>
@@ -27,9 +24,9 @@
           Persona Jurídica
         </div>
         <ul class="beneficiario-lista">
-          <li class="Jost-Regular-400" style="font-size: 1.5rem; font-style: italic;">Organizaciones y agrupaciones formalizadas.</li>
-          <li class="Jost-Regular-400" style="font-size: 1.5rem; font-style: italic;">Organizaciones comunitarias o funcionales de Puente Alto.</li>
-          <li class="Jost-Regular-400" style="font-size: 1.5rem; font-style: italic;">Deben contar con personalidad jurídica y directorio vigente.</li>
+          <li class="Jost-Regular-400" style="font-size: 1.5rem; font-style: italic;">Organizaciones comunitarias y agrupaciones formalizadas.</li>
+          <li class="Jost-Regular-400" style="font-size: 1.5rem; font-style: italic;">Deben contar con personalidad jurídica vigente.</li>
+          <li class="Jost-Regular-400" style="font-size: 1.5rem; font-style: italic;">Organizaciones comunitarias funcionales o territoriales de Puente Alto.</li>
         </ul>
       </div>
 
@@ -42,9 +39,21 @@
           Persona Natural
         </div>
         <ul class="beneficiario-lista">
-          <li class="Jost-Regular-400" style="font-size: 1.5rem;">Vecinas, Vecinos y grupos no formalizados.</li>
-          <li class="Jost-Regular-400" style="font-size: 1.5rem;">Con el patrocinio de una organización comunitaria territorial o funcional vigente.</li>
-          <li class="Jost-Regular-400" style="font-size: 1.5rem;">Contar con el apoyo firmado de al menos 100 representantes de distintos domicilios de tu sector.</li>
+          <li class="Jost-Regular-400" style="font-size: 1.5rem;">Vecina o vecino mayor de edad.</li>
+          <li class="Jost-Regular-400" style="font-size: 1.5rem;">Residencia en la comuna de Puente Alto.</li>
+          <li class="Jost-Regular-400" style="font-size: 1.5rem;">
+            Debe contar con:
+            <ul class="beneficiario-sublista" style="list-style: none; padding-left: 15px; margin-top: 8px; display: flex; flex-direction: column; gap: 8px;">
+              <li class="Jost-Regular-400" style="font-size: 1.35rem; position: relative; padding-left: 16px;">
+                <span style="position: absolute; left: 0; color: var(--color-accent-red, #e6001a);">-</span>
+                Patrocinio de una organización comunitaria ó
+              </li>
+              <li class="Jost-Regular-400" style="font-size: 1.35rem; position: relative; padding-left: 16px;">
+                <span style="position: absolute; left: 0; color: var(--color-accent-red, #e6001a);">-</span>
+                Respaldo de a lo menos 100 vecinos/as del sector a intervenir
+              </li>
+            </ul>
+          </li>
         </ul>
       </div>
 
