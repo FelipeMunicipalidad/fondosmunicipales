@@ -1,5 +1,3 @@
-# Configuración local sensible / dependiente del entorno
-lib/Conf.class.php
 
 # Archivos de subida / documentos locales
 assets/docs/*.zip
