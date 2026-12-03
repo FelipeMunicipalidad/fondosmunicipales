@@ -13,7 +13,7 @@
         Postula aquí con Clave Única
       </a>
       <a href="#kit-postulacion" class="btn-capsule btn-capsule-outline Zilla_Slab-Bold-700">
-        Descargar anexos de postulación
+        Descarga los kits
       </a>
     </div>
 

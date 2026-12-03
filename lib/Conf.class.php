@@ -61,6 +61,6 @@ class Conf
 
     static function urlVideo()
     {
-        return defined('LINK_VIDEO_YOUTUBE') ? LINK_VIDEO_YOUTUBE : 'https://www.youtube.com/';
+        return defined('LINK_VIDEO_YOUTUBE') ? LINK_VIDEO_YOUTUBE : 'https://www.youtube.com/watch?v=ZQpBUiFeAsc';
     }
 }
