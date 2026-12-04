@@ -7,9 +7,11 @@
 
 $imagesPath = Conf::imagesPath();
 $urlPostulacion = Conf::urlPostulacion();
+$urlDescargaKitMib = Conf::urlDescargaKitMib();
 $urlDescargaBases = Conf::urlDescargaBases();
 $urlDescargaAnexos = Conf::urlDescargaAnexos();
 $urlVideo = Conf::urlVideo();
+$urlVideoThumbnail = Conf::urlVideoThumbnail();
 ?>
 <!DOCTYPE html>
 <html lang="es">
@@ -30,10 +32,10 @@ $urlVideo = Conf::urlVideo();
 
   <!-- Estilos Modulares por Sección -->
   <link rel="stylesheet" href="assets/css/sections/header.css?v=1.1">
-  <link rel="stylesheet" href="assets/css/sections/hero.css?v=1.3">
+  <link rel="stylesheet" href="assets/css/sections/hero.css?v=1.4">
   <link rel="stylesheet" href="assets/css/sections/que-es.css?v=1.1">
   <link rel="stylesheet" href="assets/css/sections/requisitos.css?v=1.5">
-  <link rel="stylesheet" href="assets/css/sections/kit-postulacion.css?v=1.5">
+  <link rel="stylesheet" href="assets/css/sections/kit-postulacion.css?v=1.6">
   <link rel="stylesheet" href="assets/css/sections/como-postular.css?v=1.6">
   <link rel="stylesheet" href="assets/css/sections/faq.css?v=1.1">
   <link rel="stylesheet" href="assets/css/sections/footer.css?v=1.2">
@@ -55,6 +57,6 @@ $urlVideo = Conf::urlVideo();
   ?>
 
   <!-- Scripts Globales -->
-  <script src="assets/js/main.js?v=1.0"></script>
+  <script src="assets/js/main.js?v=1.1"></script>
 </body>
 </html>

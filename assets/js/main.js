@@ -70,27 +70,31 @@ document.addEventListener('DOMContentLoaded', () => {
   const videoFrame = document.getElementById('videoFrame');
 
   if (videoBox && videoModal) {
+    const closeVideoModal = () => {
+      videoModal.classList.remove('active');
+      if (videoFrame) {
+        videoFrame.src = '';
+      }
+    };
+
     videoBox.addEventListener('click', () => {
+      if (videoFrame) {
+        const baseSrc = videoFrame.getAttribute('data-src') || videoFrame.src;
+        if (baseSrc) {
+          const sep = baseSrc.includes('?') ? '&' : '?';
+          videoFrame.src = `${baseSrc}${sep}autoplay=1&rel=0`;
+        }
+      }
       videoModal.classList.add('active');
     });
 
     if (videoCloseBtn) {
-      videoCloseBtn.addEventListener('click', () => {
-        videoModal.classList.remove('active');
-        if (videoFrame) {
-          const src = videoFrame.src;
-          videoFrame.src = src; // Stop video
-        }
-      });
+      videoCloseBtn.addEventListener('click', closeVideoModal);
     }
 
     videoModal.addEventListener('click', (e) => {
       if (e.target === videoModal) {
-        videoModal.classList.remove('active');
-        if (videoFrame) {
-          const src = videoFrame.src;
-          videoFrame.src = src;
-        }
+        closeVideoModal();
       }
     });
   }

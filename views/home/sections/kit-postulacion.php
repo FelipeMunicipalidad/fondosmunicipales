@@ -21,19 +21,25 @@
       <div class="kit-download-card">
         <div class="kit-card-icon"><i class="fa-solid fa-file-pdf"></i></div>
         <div class="kit-card-info">
-          <h4 class="Zilla_Slab-Bold-700" style="font-size: 1.25rem;">BASES DE POSTULACIÓN</h4>
-          <p class="Jost-Regular-400" style="font-size: 0.95rem;">Objetivo del fondo, líneas de proyectos, catalogo de postulación, proceso de evaluación.</p>
+          <h4 class="Zilla_Slab-Bold-700" style="font-size: 1.25rem;">KIT MIB</h4>
         </div>
-        <a href="<?php echo $urlDescargaBases; ?>" target="_blank" rel="noopener noreferrer" class="btn-download-kit Jost-Bold-700" style="font-size: 0.95rem;"><i class="fa-solid fa-arrow-down"></i> Descargar Bases</a>
+        <a href="<?php echo $urlDescargaKitMib; ?>" target="_blank" rel="noopener noreferrer" class="btn-download-kit Jost-Bold-700" style="font-size: 0.95rem; margin-top: 20px;"><i class="fa-solid fa-arrow-down"></i> Descargar Kit MIB</a>
+      </div>
+
+      <div class="kit-download-card">
+        <div class="kit-card-icon"><i class="fa-solid fa-file-pdf"></i></div>
+        <div class="kit-card-info">
+          <h4 class="Zilla_Slab-Bold-700" style="font-size: 1.25rem;">BASES DE POSTULACIÓN</h4>
+        </div>
+        <a href="<?php echo $urlDescargaBases; ?>" target="_blank" rel="noopener noreferrer" class="btn-download-kit Jost-Bold-700" style="font-size: 0.95rem; margin-top: 20px;"><i class="fa-solid fa-arrow-down"></i> Descargar Bases</a>
       </div>
 
       <div class="kit-download-card">
         <div class="kit-card-icon"><i class="fa-solid fa-file-word"></i></div>
         <div class="kit-card-info">
           <h4 class="Zilla_Slab-Bold-700" style="font-size: 1.25rem;">Ficha de Postulación & Anexos</h4>
-          <p class="Jost-Regular-400" style="font-size: 0.95rem;">Anexos 1, 3, 6, 7-A/B, 8 y 10-A.</p>
         </div>
-        <a href="<?php echo $urlDescargaAnexos; ?>" target="_blank" rel="noopener noreferrer" class="btn-download-kit Jost-Bold-700" style="font-size: 0.95rem;"><i class="fa-solid fa-arrow-down"></i> Descargar Anexos</a>
+        <a href="<?php echo $urlDescargaAnexos; ?>" target="_blank" rel="noopener noreferrer" class="btn-download-kit Jost-Bold-700" style="font-size: 0.95rem; margin-top: 20px;"><i class="fa-solid fa-arrow-down"></i> Descargar Anexos</a>
       </div>
     </div>
 

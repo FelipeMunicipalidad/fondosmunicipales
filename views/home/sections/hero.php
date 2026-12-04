@@ -49,6 +49,9 @@
         </p>
       </div>
       <div class="hero-video-box" id="heroVideoBox" title="Reproducir video institucional">
+        <?php if (!empty($urlVideoThumbnail)): ?>
+          <img src="<?php echo $urlVideoThumbnail; ?>" alt="Miniatura video institucional" class="hero-video-thumb">
+        <?php endif; ?>
         <div class="video-play-btn">
           <i class="fa-solid fa-play"></i>
         </div>
@@ -69,6 +72,6 @@
 <div class="video-modal" id="videoModal">
   <div class="video-modal-content">
     <button class="video-close-btn" id="videoCloseBtn" aria-label="Cerrar video">&times;</button>
-    <iframe id="videoFrame" width="100%" height="100%" src="<?php echo $urlVideo; ?>" title="Video Institucional MIB" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    <iframe id="videoFrame" width="100%" height="100%" src="" data-src="<?php echo $urlVideo; ?>" title="Video Institucional MIB" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
   </div>
 </div>
