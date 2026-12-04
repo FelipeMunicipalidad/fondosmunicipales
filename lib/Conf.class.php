@@ -11,7 +11,7 @@ if (!defined('FONTS_PATH')) define('FONTS_PATH', 'assets/fonts/');
 
 // Enlaces institucionales, formulario y carpetas Drive
 if (!defined('URL_POSTULACION_CLAVEUNICA')) define('URL_POSTULACION_CLAVEUNICA', 'https://tramites.mpuentealto.cl/');
-if (!defined('URL_DRIVE_KIT_MIB')) define('URL_DRIVE_KIT_MIB', 'https://drive.google.com/drive/folders/');
+if (!defined('URL_DRIVE_KIT_MIB')) define('URL_DRIVE_KIT_MIB', 'https://drive.google.com/drive/u/1/folders/11v-qn91jseScWIVDB3eQamHylbkkplRO');
 if (!defined('URL_DRIVE_BASES')) define('URL_DRIVE_BASES', 'https://drive.google.com/drive/folders/1YzWwa5hWOgOCvW9reNlOQMdowg3CHPTF');
 if (!defined('URL_DRIVE_ANEXOS')) define('URL_DRIVE_ANEXOS', 'https://drive.google.com/drive/folders/1-9Fq1yxGVM9Hr_XtAKS43sjSZwEgCCSK');
 if (!defined('LINK_VIDEO_YOUTUBE')) define('LINK_VIDEO_YOUTUBE', 'https://www.youtube.com/embed/ZQpBUiFeAsc');
@@ -52,7 +52,7 @@ class Conf
 
     static function urlDescargaKitMib()
     {
-        return defined('URL_DRIVE_KIT_MIB') ? URL_DRIVE_KIT_MIB : 'https://drive.google.com/drive/folders/';
+        return defined('URL_DRIVE_KIT_MIB') ? URL_DRIVE_KIT_MIB : 'https://drive.google.com/drive/u/1/folders/11v-qn91jseScWIVDB3eQamHylbkkplRO';
     }
 
     static function urlDescargaBases()

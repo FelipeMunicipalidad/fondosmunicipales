@@ -76,7 +76,7 @@
             </ul>
 
             <div class="doc-subbloque">
-              <p class="doc-subbloque-title">Para el caso de organizaciones que postulen al Sistema de Televigilancia Comunitaria, sólo podrán hacerlo Juntas de Vecinos o Comités de Adelanto y deberán agregar además los siguientes documentos:</p>
+              <p class="doc-subbloque-title">Para el caso de organizaciones que postulen al Sistema de Televigilancia Comunitaria, sólo podrán hacerlo Juntas de vecinos, Comités de Adelanto y Comités de Seguridad y deberán agregar además los siguientes documentos:</p>
               <ul class="doc-items-list">
                 <li>Anexo N°11 Autorización de uso de propiedad privada para instalación y operatividad de cámaras.</li>
                 <li>Anexo N°12 Protocolo de Gestión de Información para proyectos de cámaras.</li>

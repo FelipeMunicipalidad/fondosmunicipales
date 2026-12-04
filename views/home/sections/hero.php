@@ -37,8 +37,8 @@
 
     <!-- Lema Motivacional -->
     <div class="hero-motto">
-      <h1 class="Zilla_Slab-Italic" style="font-size: 3rem;">¡El Municipio la hace</h1>
-      <h1 class="Zilla_Slab-BoldItalic" style="font-size: 3rem;">REALIDAD CONTIGO!</h1>
+      <h1 class="Zilla_Slab-Italic" style="font-size: 3rem;">¡El Municipio hace realidad contigo</h1>
+      <h1 class="Zilla_Slab-BoldItalic" style="font-size: 3rem;">LA TRANSFORMACIÓN DE NUESTROS BARRIOS!</h1>
     </div>
 
     <!-- Fila de Video de Presentación -->
