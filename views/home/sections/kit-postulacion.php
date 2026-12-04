@@ -64,7 +64,7 @@
             </div>
 
             <ul class="doc-items-list">
-              <li>Vigencia del directorio de la organización emitida al año en curso de la postulación y vigente.</li>
+              <li>Vigencia del directorio de la organización emitida al año en curso de la postulación y vigente. (En caso de que el proyecto lo requiera).</li>
               <li>Cédula de identidad por ambos lados del presidente de la organización.</li>
               <li>Anexo N°1 Ficha de Postulación al Fondo de Micro Inversión Barrial - MIB 2026.</li>
               <li>Anexo N°3 Plano General o Croquis con ubicaciones exactas de la Ejecución del Proyecto.</li>
